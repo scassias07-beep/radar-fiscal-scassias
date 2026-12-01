@@ -853,8 +853,11 @@ def test_frontend_only_accepts_validated_feed_and_rechecks_urgency_and_health():
     assert "const feedHistorico = feed.historico;" in index
     assert "state.collectorDegraded = !feed.usavel;" in index
     assert "state.feedHistorico = feedHistorico;" in index
-    assert "Última coleta saudável preservada" in index
-    assert "Histórico possivelmente desatualizado" in index
+    assert "Atualização realizada em ${formatarDataBrasilia(updatedAt)}" in index
+    assert "Atualização registrada em ${formatarDataBrasilia(state.feedAtualizadoEm)}" in index
+    assert "Histórico possivelmente desatualizado" not in index
+    assert "Fallback histórico possivelmente desatualizado" not in index
+    assert "Última coleta saudável preservada" not in index
     assert "'feed:updated'" not in index
     assert "!item.publicationDateEvidence || !item.collectedAt" in index
     assert "'html:detail:configured-regex'" in index

@@ -1261,13 +1261,13 @@ function renderKPIs(){
       bar:100 },
     { cls:"blue", b:"Última varredura",
       v: state.ultima ? state.ultima.toLocaleTimeString("pt-BR") : "--:--:--",
-      s: state.collectorDegraded
-        ? "Saúde crítica degradada: o painel não considera a coleta confiável."
-        : (state.collectorPartial
-          ? "Coleta parcial: uma ou mais fontes apresentaram falhas; consulte o diagnóstico."
-          : state.feedHistorico
-          ? "Última coleta saudável preservada; aguardando atualização das fontes."
-          : (state.online ? `Conexão ativa · ${state.bytes} bytes recebidos.` : "Leitura externa indisponível no navegador.")),
+      s: state.feedHistorico && state.feedAtualizadoEm
+        ? `Atualização registrada em ${formatarDataBrasilia(state.feedAtualizadoEm)}.`
+        : state.collectorDegraded
+          ? "Saúde crítica degradada: o painel não considera a coleta confiável."
+          : (state.collectorPartial
+            ? "Coleta parcial: uma ou mais fontes apresentaram falhas; consulte o diagnóstico."
+            : (state.online ? `Conexão ativa · ${state.bytes} bytes recebidos.` : "Leitura externa indisponível no navegador.")),
       bar: state.ultima ? 100 : 0 }
   ];
   cards.forEach(c=>{
@@ -1793,10 +1793,14 @@ async function scan(manual){
   setTimeout(()=>{ $("#scanFill").style.width = "0"; }, 900);
 
   const pill = $("#livePill");
-  pill.classList.toggle("off", state.collectorDegraded || state.feedHistorico || !respondeu);
+  pill.classList.toggle("off", state.collectorDegraded || !respondeu);
   $('#liveTxt').textContent = state.collectorDegraded
     ? "Fontes críticas degradadas"
-    : (state.collectorPartial ? "Feed parcial" : (state.feedHistorico ? "Histórico possivelmente desatualizado" : (respondeu ? "Ao vivo" : "Sem conexão")));
+    : (state.collectorPartial
+      ? "Feed parcial"
+      : (state.feedHistorico && state.feedAtualizadoEm
+        ? `Atualizado em ${formatarDataBrasilia(state.feedAtualizadoEm)}`
+        : (respondeu ? "Ao vivo" : "Sem conexão")));
 
   if(respondeu) log(`Conexão estabelecida · ${bytes.toLocaleString("pt-BR")} bytes · ${candidatos} candidatos detectados e não incorporados sem validação do coletor.`, "ok");
   else {
@@ -2029,11 +2033,13 @@ async function carregarFeedPublico(){
       state.ultima = state.feedAtualizadoEm;
       state.online = feed.aceito;
       atualizarRodapeFeed(state.feedAtualizadoEm);
-      $('#livePill').classList.toggle('off', !feed.aceito);
-      $('#liveTxt').textContent = feedHistorico ? 'Histórico possivelmente desatualizado' : (payloadPartial ? 'Feed parcial' : 'Feed atualizado');
+      $('#livePill').classList.toggle('off', !feed.usavel);
+      $('#liveTxt').textContent = feedHistorico
+        ? `Atualizado em ${formatarDataBrasilia(updatedAt)}`
+        : (payloadPartial ? 'Feed parcial' : 'Feed atualizado');
       if(feedHistorico){
-        $('#feedUpdatedAt').textContent = `Fallback histórico possivelmente desatualizado. Última coleta saudável: ${formatarDataBrasilia(updatedAt)} (horário de Brasília).`;
-        log(`Exibindo fallback histórico da última coleta saudável · ${payloadPartial ? itensParciais.length : externos.length} itens disponíveis.`, 'off');
+        $('#feedUpdatedAt').textContent = `Atualização realizada em ${formatarDataBrasilia(updatedAt)} (horário de Brasília).`;
+        log(`Atualização de ${formatarDataBrasilia(updatedAt)} carregada · ${payloadPartial ? itensParciais.length : externos.length} itens disponíveis.`, 'ok');
       }else if(payloadPartial){
         $('#livePill').classList.add('off');
         $('#feedUpdatedAt').textContent = 'Feed publicado com resultados válidos; uma ou mais fontes apresentaram falhas. Consulte o diagnóstico.';
