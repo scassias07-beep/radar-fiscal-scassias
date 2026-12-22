@@ -748,7 +748,7 @@
         <button class="btn client-only" id="sendWhats" type="button" hidden>Abrir no WhatsApp</button>
         <button class="btn client-only" id="sendMail" type="button" hidden>Abrir no e-mail</button>
         <a class="btn creator-only" id="openCanva" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Abrir Canva ↗</a>
-        <a class="btn creator-only" id="openGPT" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Melhorar no ChatGPT ↗</a>
+        <a class="btn creator-only" id="openGPT" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Criar no ChatGPT ↗</a>
       </div>
       <div class="modal-note">Dica: o botão já deixa o texto pronto aqui dentro do Radar. Use Canva/ChatGPT só se quiser transformar em arte, carrossel ou refinar a linguagem.</div>
     </div>
@@ -1213,7 +1213,7 @@ function atualizarModal(){
   document.querySelectorAll(".creator-only").forEach(e => e.hidden = cliente);
   document.querySelector("#contentModal .modal-note").textContent = cliente
     ? "Confira a notícia na fonte original e ajuste o texto antes de enviar. Você escolhe o contato no WhatsApp ou no e-mail."
-    : "O ChatGPT abre com o texto junto. Se o campo vier vazio, cole com Ctrl+V. No Canva, é preciso colar: o texto já vai copiado.";
+    : "Criar no ChatGPT leva o pedido completo e a notícia. Anexe lá o logotipo e peças anteriores. Se o campo vier vazio, cole. No Canva, é preciso colar.";
   $("#modalTitle").textContent = cliente ? "Enviar ao cliente" : MODAL_FORMATS.find(([t])=>t===modalTipo)?.[1] + " — conteúdo SCASSIAS";
   $("#modalSubtitle").textContent = modalItem.titulo;
   $("#modalOutput").value = textoPost(modalItem, modalTipo);
@@ -1953,8 +1953,42 @@ $("#scanBtn").addEventListener("click", () => scan(true));
 $("#modalClose").addEventListener("click", fecharModalConteudo);
 $("#contentModal").addEventListener("click", e => { if(e.target.id === "contentModal") fecharModalConteudo(); });
 $("#copyModal").addEventListener("click", () => copiarTexto($("#modalOutput").value));
+const PEDIDO = {
+  carrossel: { peca:"um carrossel profissional", formato:"Formato: 1080 × 1350 px (4:5).\n* Alta resolução.\n* Slides individuais, prontos para publicação.\n* Quantidade de slides definida conforme a necessidade do conteúdo.",
+    abertura:"Desenvolva uma capa com alto poder de atração, capaz de despertar curiosidade e incentivar a continuidade da leitura.\n* Distribua o conteúdo de maneira inteligente, evitando excesso de informações por slide.",
+    entrega:"Desenvolva efetivamente todas as peças visuais do carrossel" },
+  linkedin: { peca:"um post profissional (peça única, com legenda)", formato:"Formato: 1080 × 1350 px (4:5).\n* Alta resolução.\n* Uma única arte, pronta para publicação, e a legenda separada.",
+    abertura:"Comece a arte e a legenda com um excelente gancho, que prenda a atenção sem exagerar nem prometer o que a informação não diz.\n* Deixe na arte só o essencial e leve o restante para a legenda.",
+    entrega:"Desenvolva efetivamente a peça visual e a legenda" },
+  reels: { peca:"um Reels profissional", formato:"Formato: 1080 × 1920 px (9:16).\n* Alta resolução.\n* Capa, arte de cada cena e texto de narração, na ordem de gravação.",
+    abertura:"Abra com um excelente gancho nos primeiros 3 segundos, sem exagerar nem prometer o que a informação não diz.\n* Use cenas curtas, com pouco texto na tela.",
+    entrega:"Desenvolva efetivamente a capa e as artes de todas as cenas" }
+};
 function pedidoChatGPT(texto){
-  return "Melhore o texto abaixo para publicação. Use somente as informações que estão nele, sem acrescentar dado, prazo, número ou promessa, e mantenha a fonte.\n\n" + texto;
+  const p = PEDIDO[modalTipo] || PEDIDO.linkedin;
+  return `Atue como um especialista em design gráfico, branding, marketing digital e comunicação estratégica, com mais de 15 anos de experiência.
+Com base nas informações fornecidas, desenvolva ${p.peca}, visualmente sofisticado e estrategicamente estruturado para as redes sociais.
+
+Diretrizes obrigatórias:
+* Utilize as informações fornecidas como base para a construção do conteúdo, sem inventar dados ou alterar o sentido original.
+* Aprimore a comunicação, tornando-a mais estratégica, clara, objetiva e envolvente.
+* Preserve integralmente a identidade visual da minha marca, respeitando a paleta de cores, tipografia, logotipo, elementos gráficos e padrão estético dos materiais anteriores. Se o logotipo e os materiais não estiverem anexados nesta conversa, peça antes de criar as artes.
+* Mantenha a consistência visual em todas as peças, respeitando hierarquia tipográfica, alinhamento, espaçamento e proporções.
+* ${p.abertura}
+* Utilize recursos gráficos que valorizem o conteúdo, sem comprometer a sofisticação da marca.
+* Evite designs genéricos, elementos excessivos e características visuais que remetam a materiais produzidos por inteligência artificial.
+* Não coloque instruções internas na composição final.
+* Finalize com uma chamada para ação (CTA) coerente com o objetivo da publicação.
+
+Especificações técnicas:
+* ${p.formato}
+* Revisão ortográfica e gramatical obrigatória.
+
+O resultado deve transmitir autoridade, credibilidade, profissionalismo e posicionamento de marca, com qualidade equivalente à de uma agência de design especializada.
+Não entregue apenas sugestões, roteiros ou descrições. ${p.entrega}, mantendo o padrão da minha marca como referência principal.
+
+INFORMAÇÕES FORNECIDAS:
+${texto}`;
 }
 $("#openGPT").addEventListener("click", e => {
   const pedido = pedidoChatGPT($("#modalOutput").value);
