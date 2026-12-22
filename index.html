@@ -503,6 +503,12 @@
   li.mais{list-style:none;text-align:center;padding:24px}
   .side{display:flex;flex-direction:column;gap:16px}
   @media(max-width:640px){.wrap{padding:14px 16px 40px}.tabs{gap:18px}.main-filters>*{flex:1 1 100%}}
+  /* Contraste: textos auxiliares e campos visíveis */
+  html:not([data-theme="dark"]){--txt-2:#243b47;--txt-3:#415863}
+  .search input,.main-filters .filter-chip,.more-filters .chip,.more-filters .filter-chip{border:1.5px solid #6f8994}
+  .search input::placeholder,.main-filters input::placeholder{color:var(--txt-3);opacity:1}
+  .search svg{color:var(--txt-2);stroke:var(--txt-2)}
+  #feed .i-meta,.exec-news .quando{font-size:13.5px}
 </style>
 </head>
 <body data-view="noticias">
