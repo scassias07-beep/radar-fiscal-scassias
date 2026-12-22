@@ -1043,7 +1043,7 @@ function renderExecutive(){
   oficiais.forEach(i => {
     const li = el("li");
     li.appendChild(el("b", null, `${fmtBR(i.data)} · ${i.titulo}`));
-    li.appendChild(el("p", null, i.trechos[0]));
+    li.appendChild(el("p", null, resumoCurto(i.trechos)[0]));
     ul.appendChild(li);
   });
 }
@@ -1059,10 +1059,33 @@ let modalItem = null;
 let modalTipo = "linkedin";
 
 function nomeEscritorio(){ return $("#officeName").value.trim(); }
+/* Versão curta: só frases inteiras da notícia. Abertura + prazo com a consequência. */
+function resumoCurto(trechos){
+  const frases = p => p.split(/(?<=[.!?;])\s+(?=[A-ZÀ-Ú“"])/).map(f => f.trim()).filter(Boolean);
+  const maiuscula = t => t.charAt(0).toUpperCase() + t.slice(1);
+  const paragrafos = trechos.map(frases);
+  const iAbre = Math.max(0, trechos.findIndex(t => t.length >= 120));
+  const abre = paragrafos[iAbre][0];
+  const escolhidas = [abre];
+  let tamanho = abre.length;
+  for(const marca of [/se não |sob pena|multa|cancelad/i, /prazo|até o dia|até \d|entre \d/i]){
+    for(const [n,lista] of paragrafos.entries()){
+      const k = lista.findIndex((f,j) => !(n === iAbre && j === 0) && marca.test(f));
+      if(k < 0) continue;
+      const bloco = (/^(Se|Caso|Do contrário)\b/.test(lista[k]) && k > 0 ? lista[k-1] + " " : "") + lista[k]
+        + (/^(Se|Caso|Do contrário)\b/.test(lista[k+1] || "") ? " " + lista[k+1] : "");
+      if(tamanho + bloco.length > 700 || escolhidas.some(e => e.includes(lista[k]))) continue;
+      escolhidas.push(maiuscula(bloco)); tamanho += bloco.length;
+      return escolhidas;
+    }
+  }
+  return escolhidas;
+}
 function corpoNoticia(i){
   if(i.trechos.length){
-    const t = i.trechos.join("\n\n");
-    return i.trechosParciais ? t + "\n\nHá outros detalhes na notícia completa." : t;
+    const curtas = resumoCurto(i.trechos);
+    const inteiro = curtas.join(" ").length >= i.trechos.join(" ").length && !i.trechosParciais;
+    return curtas.join("\n\n") + (inteiro ? "" : "\n\nHá outras condições e detalhes na notícia completa.");
   }
   const resumo = (i.resumo || "").trim();
   if(!resumo || norm(resumo) === norm(i.titulo) || /^Publicação (monitorada em|coletada)/.test(resumo)) return "";
@@ -1090,7 +1113,7 @@ function textoPost(i,tipo){
   const fonte = `Fonte: ${i.fonte}\n${i.url}`;
   const cta = "Ficou com dúvida? Fale com a gente.";
   if(tipo === "carrossel"){
-    const partes = i.trechos.length ? i.trechos : [corpo];
+    const partes = i.trechos.length ? resumoCurto(i.trechos) : [corpo];
     const slides = [i.titulo, ...partes, cta].map((t,n)=>`Slide ${n+1}\n${t}`);
     return [...slides, fonte].join("\n\n");
   }
@@ -1405,8 +1428,11 @@ function renderFeed(){
     li.appendChild(h);
     if(i.trechos.length){
       const box = el("div","trechos");
-      box.appendChild(el("b", null, "Trechos da notícia"));
-      i.trechos.forEach(t => box.appendChild(el("p", null, t)));
+      resumoCurto(i.trechos).forEach(t => box.appendChild(el("p", null, t)));
+      const mais = el("details");
+      mais.appendChild(el("summary", null, "Ver mais trechos da notícia"));
+      i.trechos.forEach(t => mais.appendChild(el("p", null, t)));
+      box.appendChild(mais);
       li.appendChild(box);
     }else if(corpoNoticia(i)){
       li.appendChild(el("p", null, corpoNoticia(i)));
