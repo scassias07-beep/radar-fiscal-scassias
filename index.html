@@ -747,8 +747,8 @@
         <button class="btn" id="copyModal" type="button">Copiar texto</button>
         <button class="btn client-only" id="sendWhats" type="button" hidden>Abrir no WhatsApp</button>
         <button class="btn client-only" id="sendMail" type="button" hidden>Abrir no e-mail</button>
-        <a class="btn creator-only" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Abrir Canva ↗</a>
-        <a class="btn creator-only" href="https://chat.openai.com/" target="_blank" rel="noopener noreferrer">Abrir ChatGPT ↗</a>
+        <a class="btn creator-only" id="openCanva" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Abrir Canva ↗</a>
+        <a class="btn creator-only" id="openGPT" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Melhorar no ChatGPT ↗</a>
       </div>
       <div class="modal-note">Dica: o botão já deixa o texto pronto aqui dentro do Radar. Use Canva/ChatGPT só se quiser transformar em arte, carrossel ou refinar a linguagem.</div>
     </div>
@@ -1213,7 +1213,7 @@ function atualizarModal(){
   document.querySelectorAll(".creator-only").forEach(e => e.hidden = cliente);
   document.querySelector("#contentModal .modal-note").textContent = cliente
     ? "Confira a notícia na fonte original e ajuste o texto antes de enviar. Você escolhe o contato no WhatsApp ou no e-mail."
-    : "Dica: o botão já deixa o texto pronto aqui dentro do Radar. Use Canva/ChatGPT só se quiser transformar em arte, carrossel ou refinar a linguagem.";
+    : "O ChatGPT abre com o texto junto. Se o campo vier vazio, cole com Ctrl+V. No Canva, é preciso colar: o texto já vai copiado.";
   $("#modalTitle").textContent = cliente ? "Enviar ao cliente" : MODAL_FORMATS.find(([t])=>t===modalTipo)?.[1] + " — conteúdo SCASSIAS";
   $("#modalSubtitle").textContent = modalItem.titulo;
   $("#modalOutput").value = textoPost(modalItem, modalTipo);
@@ -1935,6 +1935,16 @@ $("#scanBtn").addEventListener("click", () => scan(true));
 $("#modalClose").addEventListener("click", fecharModalConteudo);
 $("#contentModal").addEventListener("click", e => { if(e.target.id === "contentModal") fecharModalConteudo(); });
 $("#copyModal").addEventListener("click", () => copiarTexto($("#modalOutput").value));
+function pedidoChatGPT(texto){
+  return "Melhore o texto abaixo para publicação. Use somente as informações que estão nele, sem acrescentar dado, prazo, número ou promessa, e mantenha a fonte.\n\n" + texto;
+}
+$("#openGPT").addEventListener("click", e => {
+  const pedido = pedidoChatGPT($("#modalOutput").value);
+  const url = "https://chatgpt.com/?q=" + encodeURIComponent(pedido);
+  e.currentTarget.href = url.length <= 8000 ? url : "https://chatgpt.com/";
+  copiarTexto(pedido);
+});
+$("#openCanva").addEventListener("click", () => copiarTexto($("#modalOutput").value));
 document.addEventListener("keydown", e => { if(e.key === "Escape") fecharModalConteudo(); });
 
 
