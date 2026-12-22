@@ -1068,7 +1068,7 @@ function resumoCurto(trechos){
   const abre = paragrafos[iAbre][0];
   const escolhidas = [abre];
   let tamanho = abre.length;
-  for(const marca of [/se não |sob pena|multa|cancelad/i, /prazo|até o dia|até \d|entre \d/i]){
+  for(const marca of [/se não |sob pena|multa/i, /prazo|até o dia|até \d|entre \d/i]){
     for(const [n,lista] of paragrafos.entries()){
       const k = lista.findIndex((f,j) => !(n === iAbre && j === 0) && marca.test(f));
       if(k < 0) continue;
