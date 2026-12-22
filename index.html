@@ -1235,9 +1235,27 @@ function fecharModalConteudo(){
   m.setAttribute("aria-hidden", "true");
 }
 
+function avisoCopia(ok){
+  const nota = document.querySelector("#contentModal .modal-note");
+  nota.textContent = ok ? "✓ Texto copiado. Para colar: Ctrl+V no computador, ou toque e segure no celular."
+    : "Não consegui copiar sozinho. O texto está selecionado: use Ctrl+C ou a opção Copiar do celular.";
+  nota.setAttribute("role","status");
+  nota.style.fontWeight = "700";
+  if(!ok){ const campo = $("#modalOutput"); campo.focus(); campo.select(); }
+}
 function copiarTexto(txt){
-  if(navigator.clipboard) navigator.clipboard.writeText(txt);
-  log("Texto de conteúdo copiado para a área de transferência.", "ok");
+  // cópia imediata, antes de outra aba abrir e tirar o foco
+  const aux = document.createElement("textarea");
+  aux.value = txt; aux.setAttribute("readonly","");
+  aux.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+  $("#contentModal").appendChild(aux);
+  const anterior = document.activeElement;
+  aux.focus(); aux.select(); aux.setSelectionRange(0, txt.length);
+  let ok = false;
+  try{ ok = document.execCommand("copy"); }catch(e){}
+  aux.remove(); anterior?.focus?.();
+  if(ok || !navigator.clipboard){ avisoCopia(ok); }
+  else navigator.clipboard.writeText(txt).then(() => avisoCopia(true), () => avisoCopia(false));
 }
 
 function prioridadeItem(i){
