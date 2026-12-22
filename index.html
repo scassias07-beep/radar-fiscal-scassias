@@ -1082,7 +1082,7 @@ function textoCliente(i){
   const resumo = (i.resumo || "").trim();
   const curto = resumo.length > 280 ? resumo.slice(0,280).replace(/\s+\S*$/,"") + "…" : resumo;
   const linhas = [`*${nomeEscritorio() || "[nome da contabilidade]"} informa*`, i.titulo];
-  if(curto && norm(curto) !== norm(i.titulo)) linhas.push(curto);
+  if(curto && norm(curto) !== norm(i.titulo) && !/^Publicação monitorada em/.test(curto)) linhas.push(curto);
   linhas.push(`Fonte: ${i.fonte}${urlExternaSegura(i.url) ? "\n" + i.url : ""}`, "Ficou com dúvida sobre como isso afeta a sua empresa? Fale com a gente.");
   return linhas.join("\n\n");
 }
