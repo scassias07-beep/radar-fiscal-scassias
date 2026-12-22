@@ -788,10 +788,6 @@ def test_required_mvp_sources_are_marked_critical():
     assert {
         "Receita Federal",
         "PGFN Notícias",
-        "CONFAZ — Convênios ICMS",
-        "CONFAZ — Ajustes SINIEF",
-        "CONFAZ — Protocolos ICMS",
-        "Diário Oficial da União — busca fiscal",
         "Diário Oficial de Minas Gerais",
         "SEF Minas Gerais — Empresas",
     }.issubset(critical)

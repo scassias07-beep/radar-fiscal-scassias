@@ -222,7 +222,7 @@
   },
   {
     "name": "CONFAZ — Convênios ICMS",
-    "critical": true,
+    "critical": false,
     "type": "html",
     "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/{year}/{year}",
     "category": "icms",
@@ -247,7 +247,7 @@
   },
   {
     "name": "CONFAZ — Ajustes SINIEF",
-    "critical": true,
+    "critical": false,
     "type": "html",
     "url": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/{year}/{year}",
     "category": "icms",
@@ -272,7 +272,7 @@
   },
   {
     "name": "CONFAZ — Protocolos ICMS",
-    "critical": true,
+    "critical": false,
     "type": "html",
     "url": "https://www.confaz.fazenda.gov.br/legislacao/protocolos/{year}/{year}",
     "category": "icms",
@@ -324,7 +324,7 @@
   },
   {
     "name": "Diário Oficial da União — busca fiscal",
-    "critical": true,
+    "critical": false,
     "type": "dou",
     "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=tribut%C3%A1rio%20OR%20fiscal%20OR%20ICMS%20OR%20reforma%20tribut%C3%A1ria&s=todos&exactDate=all&sortType=0",
     "category": "legislacao",
