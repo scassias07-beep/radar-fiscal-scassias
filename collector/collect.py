@@ -26,6 +26,11 @@ from urllib.request import HTTPRedirectHandler, HTTPSHandler, Request, build_ope
 import xml.etree.ElementTree as ET
 import ssl
 
+try:
+    import trechos as leitor_trechos
+except ImportError:  # importado como pacote (testes)
+    from collector import trechos as leitor_trechos
+
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "collector" / "sources.json"
 OUTPUT = ROOT / "data" / "news.json"
@@ -1333,6 +1338,29 @@ def health_gate_exit_code(health: dict) -> int:
     return 0 if health.get("status") in {"healthy", "partial"} else 1
 
 
+def anexar_trechos(items: list[dict], anteriores: list[dict], limite: int = 40) -> None:
+    """Guarda trechos literais das notícias oficiais; falha de leitura não derruba a coleta."""
+    salvos = {i.get("url"): i for i in anteriores if i.get("trechos")}
+    lidos = 0
+    for item in items:
+        url = item.get("url", "")
+        if url in salvos:
+            item["trechos"] = salvos[url]["trechos"]
+            item["trechosParciais"] = salvos[url].get("trechosParciais", True)
+            continue
+        if lidos >= limite or not leitor_trechos.pode_ler(url):
+            continue
+        lidos += 1
+        try:
+            raw = _fetch_detail(url, {"url": url, "retryAttempts": 1, "timeout": 15})
+            achado = leitor_trechos.extrair(raw.decode("utf-8", "replace"), url)
+        except Exception as exc:
+            print(f"- sem trechos {url}: {str(exc)[:120]}")
+            continue
+        if achado:
+            item.update(achado)
+
+
 def persist_payload(payload: dict, health: dict, output: Path = OUTPUT) -> bool:
     if health.get("status") not in {"healthy", "partial"}:
         return False
@@ -1420,6 +1448,7 @@ def main():
         if not item.get("impactTags"):
             item.update(strategic_analysis(item.get("title", ""), item.get("summary", ""), item.get("category", "receita"), int(item.get("score", 0))))
     items = sorted(by_id.values(), key=lambda x: x.get("publishedAt", ""), reverse=True)[:MAX_ITEMS]
+    anexar_trechos(items, old.get("items", []))
     health = source_health(statuses)
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
