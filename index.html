@@ -1386,10 +1386,8 @@ function renderFeed(){
     enriquecer(i);
     const li = el("li","item"+(i.novo?" fresh":""));
     const d = diffDias(i.prazo || "9999-12-31");
-    const prio = prioridadeItem(i);
     const meta = el("div","i-meta");
     meta.appendChild(el("span","cat "+CAT[i.cat].cls, CAT[i.cat].nome));
-    meta.appendChild(el("span","prio "+prioridadeCls(prio), "Prioridade "+prioridadeNome(prio)));
     meta.appendChild(el("span","i-date", fmtBR(i.data)));
     meta.appendChild(el("span","i-ago", ago(i.data)));
     if(i.novo) meta.appendChild(el("span","novo","NOVO"));
