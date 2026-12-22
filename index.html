@@ -332,6 +332,7 @@
   .filter-chip input[type="date"]{color-scheme:dark;max-width:145px}
   .filter-chip.custom-range{display:none}
   .filter-chip.custom-range.on{display:inline-flex}
+  .modal-actions [hidden]{display:none}
   .filter-status{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;padding-top:13px;border-top:1px solid var(--line-soft)}
   .filter-summary{font-size:14px;color:var(--txt-2);font-weight:700}
   .clear-filters{display:none;cursor:pointer;border:1px solid #7a8593;background:#38404a;color:var(--txt);border-radius:999px;padding:8px 12px;font:800 13px var(--font)}
@@ -611,6 +612,19 @@
           <label class="filter-chip">Fonte
             <select id="sourceFilter"><option value="todas">Todas</option></select>
           </label>
+          <label class="filter-chip">Setor do cliente
+            <select id="sectorFilter">
+              <option value="todos">Todos</option>
+              <option value="varejo">Comércio varejista</option>
+              <option value="atacado">Atacadista e distribuidor</option>
+              <option value="industria">Indústria</option>
+              <option value="servicos">Serviços</option>
+            </select>
+          </label>
+          <label class="filter-chip" id="generalWrap" style="display:none"><input type="checkbox" id="includeGeneral" checked> Incluir notícias gerais</label>
+          <label class="filter-chip">Sua contabilidade
+            <input type="text" id="officeName" maxlength="60" placeholder="Ex.: Contabilidade HS" autocomplete="organization">
+          </label>
         </div>
         <div class="filter-status">
           <span class="filter-summary" id="filterSummary">Nenhum filtro ativo</span>
@@ -674,8 +688,10 @@
       <textarea class="content-output" id="modalOutput" spellcheck="true"></textarea>
       <div class="modal-actions">
         <button class="btn" id="copyModal" type="button">Copiar texto</button>
-        <a class="btn" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Abrir Canva ↗</a>
-        <a class="btn" href="https://chat.openai.com/" target="_blank" rel="noopener noreferrer">Abrir ChatGPT ↗</a>
+        <button class="btn client-only" id="sendWhats" type="button" hidden>Abrir no WhatsApp</button>
+        <button class="btn client-only" id="sendMail" type="button" hidden>Abrir no e-mail</button>
+        <a class="btn creator-only" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Abrir Canva ↗</a>
+        <a class="btn creator-only" href="https://chat.openai.com/" target="_blank" rel="noopener noreferrer">Abrir ChatGPT ↗</a>
       </div>
       <div class="modal-note">Dica: o botão já deixa o texto pronto aqui dentro do Radar. Use Canva/ChatGPT só se quiser transformar em arte, carrossel ou refinar a linguagem.</div>
     </div>
@@ -911,6 +927,8 @@ const state = {
   periodStart: "",
   periodEnd: "",
   fonte: "todas",
+  setor: "todos",
+  incluirGerais: true,
   sort: "recent",
   bytes: 0,
   ultima: null,
@@ -1059,8 +1077,28 @@ const MODAL_FORMATS = [
 let modalItem = null;
 let modalTipo = "linkedin";
 
+function nomeEscritorio(){ return $("#officeName").value.trim(); }
+function textoCliente(i){
+  const resumo = (i.resumo || "").trim();
+  const curto = resumo.length > 280 ? resumo.slice(0,280).replace(/\s+\S*$/,"") + "…" : resumo;
+  const linhas = [`*${nomeEscritorio() || "[nome da contabilidade]"} informa*`, i.titulo];
+  if(curto && norm(curto) !== norm(i.titulo)) linhas.push(curto);
+  linhas.push(`Fonte: ${i.fonte}${urlExternaSegura(i.url) ? "\n" + i.url : ""}`, "Ficou com dúvida sobre como isso afeta a sua empresa? Fale com a gente.");
+  return linhas.join("\n\n");
+}
+function enviarCliente(canal){
+  if(!nomeEscritorio()){
+    fecharModalConteudo(); $("#officeName").focus();
+    log("Preencha o nome da sua contabilidade antes de enviar.", "off");
+    return;
+  }
+  const texto = $("#modalOutput").value;
+  if(canal === "whatsapp") window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank", "noopener");
+  else window.location.href = `mailto:?subject=${encodeURIComponent(nomeEscritorio() + " informa: " + modalItem.titulo)}&body=${encodeURIComponent(texto.replace(/\*/g,""))}`;
+}
 function textoPost(i,tipo){
   enriquecer(i);
+  if(tipo === "cliente") return textoCliente(i);
   if(tipo === "carrossel") return `Carrossel Instagram SCASSIAS
 
 Slide 1 — Gancho
@@ -1180,7 +1218,14 @@ function renderModalTabs(){
 function atualizarModal(){
   if(!modalItem) return;
   renderModalTabs();
-  $("#modalTitle").textContent = MODAL_FORMATS.find(([t])=>t===modalTipo)?.[1] + " — conteúdo SCASSIAS";
+  const cliente = modalTipo === "cliente";
+  $("#modalTabs").style.display = cliente ? "none" : "";
+  document.querySelectorAll(".client-only").forEach(e => e.hidden = !cliente);
+  document.querySelectorAll(".creator-only").forEach(e => e.hidden = cliente);
+  document.querySelector("#contentModal .modal-note").textContent = cliente
+    ? "Confira a notícia na fonte original e ajuste o texto antes de enviar. Você escolhe o contato no WhatsApp ou no e-mail."
+    : "Dica: o botão já deixa o texto pronto aqui dentro do Radar. Use Canva/ChatGPT só se quiser transformar em arte, carrossel ou refinar a linguagem.";
+  $("#modalTitle").textContent = cliente ? "Enviar ao cliente" : MODAL_FORMATS.find(([t])=>t===modalTipo)?.[1] + " — conteúdo SCASSIAS";
   $("#modalSubtitle").textContent = modalItem.titulo;
   $("#modalOutput").value = textoPost(modalItem, modalTipo);
 }
@@ -1309,6 +1354,22 @@ function passaPeriodo(i){
   }
   return true;
 }
+/* Classificação por palavras-chave: é uma triagem inicial, o contador confere antes de enviar. */
+const SETORES = {
+  varejo: /\b(varej\w*|supermercad\w*|farmacias?|drogarias?|nfc-?e|comercio eletronico|e-commerce|lojistas?|substituicao tributaria)\b/,
+  atacado: /\b(atacad\w*|distribuidor(a|es|as)?|importacao|importador\w*|substituicao tributaria)\b/,
+  industria: /\b(industri\w*|ipi|fabricantes?|fabricacao|manufatur\w*|substituicao tributaria)\b/,
+  servicos: /\b(iss|issqn|nfs-?e|prestador\w* de servicos?|prestacao de servicos?|setor de servicos)\b/
+};
+function setoresDoItem(i){
+  const blob = norm(`${i.titulo} ${i.resumo}`);
+  return Object.keys(SETORES).filter(k => SETORES[k].test(blob));
+}
+function passaSetor(i){
+  if(state.setor === "todos") return true;
+  const s = setoresDoItem(i);
+  return s.includes(state.setor) || (state.incluirGerais && !s.length);
+}
 function itemFonteKey(i){ return norm(i.fonte || ""); }
 function passaFiltros(i, opts={}){
   enriquecer(i);
@@ -1322,6 +1383,7 @@ function passaFiltros(i, opts={}){
   if(state.prioridade !== "todas" && prioridadeItem(i) !== state.prioridade) return false;
   if(state.fonte !== "todas" && !itemFonteKey(i).includes(state.fonte) && !state.fonte.includes(itemFonteKey(i))) return false;
   if(!passaPeriodo(i)) return false;
+  if(!passaSetor(i)) return false;
   if(q){
     const blob = norm(`${i.titulo} ${i.resumo} ${i.fonte} ${CAT[i.cat]?.nome || ""} ${i.data} ${(i.impactos||[]).map(k=>IMPACT_LABELS[k]).join(" ")} ${i.quemAfeta||""} ${i.acaoRecomendada||""}`);
     if(!blob.includes(q)) return false;
@@ -1361,6 +1423,7 @@ function filtrosAtivos(){
   if(state.onlyPrazo) ativos.push("prazo");
   if(state.periodo !== "todos") ativos.push("período");
   if(state.fonte !== "todas") ativos.push("fonte");
+  if(state.setor !== "todos") ativos.push("setor");
   return ativos;
 }
 function renderFilterSummary(arr){
@@ -1376,6 +1439,8 @@ function renderFilterSummary(arr){
 function limparFiltros(){
   state.cat = "todas"; state.q = ""; state.prioridade = "todas"; state.impact = "todos";
   state.onlyPrazo = false; state.periodo = "todos"; state.periodStart = ""; state.periodEnd = ""; state.fonte = "todas";
+  state.setor = "todos"; state.incluirGerais = true;
+  $("#sectorFilter").value = "todos"; $("#includeGeneral").checked = true; $("#generalWrap").style.display = "none";
   $("#q").value = ""; $("#priorityFilter").value = "todas"; $("#impact").value = "todos"; $("#onlyPrazo").checked = false;
   $("#periodFilter").value = "todos"; $("#periodStart").value = ""; $("#periodEnd").value = ""; $("#sourceFilter").value = "todas";
   refreshViews();
@@ -1458,7 +1523,8 @@ function renderFeed(){
     });
     li.appendChild(strategic);
     const actions = el("div","content-actions");
-    [["linkedin","Gerar post"],["carrossel","Carrossel"],["reels","Reels"],["whatsapp","WhatsApp"]].forEach(([tipo,label])=>{
+    [["cliente","Enviar ao cliente"],["linkedin","Gerar post"],["carrossel","Carrossel"],["reels","Reels"]].forEach(([tipo,label])=>{
+      if(tipo === "cliente" && /^Ocorrência de /.test(i.titulo)) return; /* trecho solto de diário oficial: não vai para cliente */
       const b = el("button","mini-btn",label);
       b.type = "button";
       b.addEventListener("click", () => abrirModalConteudo(i,tipo));
@@ -1858,6 +1924,12 @@ $("#periodStart").addEventListener("change", e => { state.periodStart = e.target
 $("#periodEnd").addEventListener("change", e => { state.periodEnd = e.target.value; state.periodo = "custom"; $("#periodFilter").value = "custom"; refreshViews(); });
 $("#sourceFilter").addEventListener("change", e => { state.fonte = e.target.value; refreshViews(); });
 $("#clearFilters").addEventListener("click", limparFiltros);
+$("#sectorFilter").addEventListener("change", e => { state.setor = e.target.value; $("#generalWrap").style.display = state.setor === "todos" ? "none" : ""; refreshViews(); });
+$("#includeGeneral").addEventListener("change", e => { state.incluirGerais = e.target.checked; refreshViews(); });
+try{ $("#officeName").value = localStorage.getItem("radar-fiscal-escritorio") || ""; }catch(_){}
+$("#officeName").addEventListener("input", e => { try{ localStorage.setItem("radar-fiscal-escritorio", e.target.value); }catch(_){} });
+$("#sendWhats").addEventListener("click", () => enviarCliente("whatsapp"));
+$("#sendMail").addEventListener("click", () => enviarCliente("email"));
 $("#sort").addEventListener("change", e => { state.sort = e.target.value; refreshViews(); });
 $("#scanBtn").addEventListener("click", () => scan(true));
 $("#modalClose").addEventListener("click", fecharModalConteudo);
