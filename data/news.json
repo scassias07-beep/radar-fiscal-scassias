@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-23T02:35:39.923003+00:00",
+  "updatedAt": "2026-12-23T10:23:39.703424+00:00",
   "items": [
+    {
+      "id": "563f84be6a0114c0",
+      "title": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
+      "source": "JOTA",
+      "category": "reforma",
+      "summary": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
+      "publishedAt": "2026-12-23T08:40:24+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 29,
+      "impactTags": [
+        "caixa",
+        "risco",
+        "reforma",
+        "judicial",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Impacto no caixa",
+        "Risco fiscal",
+        "Reforma Tributária",
+        "Decisão judicial",
+        "Oportunidade consultiva"
+      ],
+      "priority": "alta",
+      "opportunityScore": 84,
+      "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
+      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
+      "whyItMatters": "pode alterar fluxo de caixa e precificação",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25'."
+      }
+    },
+    {
+      "id": "3de0432f536e0924",
+      "title": "Quanto vale um crédito tributário?",
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/quanto-vale-um-credito-tributario",
+      "source": "JOTA",
+      "category": "reforma",
+      "summary": "Securitização da dívida ativa e a dimensão jurídica da precificação dos créditos públicos",
+      "publishedAt": "2026-12-23T08:05:26+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 16,
+      "impactTags": [
+        "caixa",
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Impacto no caixa",
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 51,
+      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
+      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
+      "whyItMatters": "pode alterar fluxo de caixa e precificação",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Quanto vale um crédito tributário?' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Quanto vale um crédito tributário?' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Quanto vale um crédito tributário?'."
+      }
+    },
+    {
+      "id": "0081396ce3a3486c",
+      "title": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - Sistema FENACON",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmMzeUxkVE1iVlJMblVtS1ZmTXZCczZnaG14aGFqLUp6bktBNUprNk4zM2xKWUJGS1J0NW9EZzc3MF9hYW9SYVd6Q2luMEdxTmJnb1NtNGEtYmlpQjROTXU2aXlQa2tnZmc4UDFTUHNmeHVjc3pxeVhFcURYOHhFNGpJLTZtbzhidTlBczFwdDQ1MUVhSE9vVmlsWlR4ZUtjdmhHWDBCWlBwSUFhVDJNdjJxZVNkT3E3UFFhcHV4QkdWWm5EeVhFeXRzZlRjWnF3ZUZ5RHJfeUhRSHBOVG9F?oc=5",
+      "source": "Google News — Comitê Gestor IBS",
+      "category": "reforma",
+      "summary": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores Sistema FENACON",
+      "publishedAt": "2026-12-23T03:21:00+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 17,
+      "impactTags": [
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 35,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - Sistema FENACON' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - Sistema FENACON' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - Sistema FENACON'."
+      }
+    },
     {
       "id": "2bd1b90b9abd522f",
       "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS detalham regras sobre importações, obras, seguros e veículos, com reflexos nos transportes e na indústria - Diário do Transporte",
@@ -10,7 +108,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS detalham regras sobre importações, obras, seguros e veículos, com reflexos nos transportes e na indústria Diário do Transporte",
       "publishedAt": "2026-12-23T00:10:16+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -32,6 +130,616 @@
       }
     },
     {
+      "id": "9ba9e03f5456556f",
+      "title": "Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 1",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A1%2C%22textoPesquisa%22%3A%22ICMS%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 1
+      },
+      "category": "icms",
+      "summary": "dorias e sobre Prestacoes de Servicos de Transporte Interestadual e Intermunicipal e de Comunicacao ICMS O GOVERNADOR DO ESTADO DE MINAS GERAIS, no uso de atribuicao que lhe confere o inciso VII do art 90",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 23,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 23,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 1' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 1' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 1'."
+      }
+    },
+    {
+      "id": "b5b16d134a2b1332",
+      "title": "Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 27",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A27%2C%22textoPesquisa%22%3A%22ICMS%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 27
+      },
+      "category": "icms",
+      "summary": "s de pagamento do credito tributario, tais como parcelamento e utilizacao de creditos acumulados de ICMS proprios ou recebidos, sem prejuizo da exigencia de garantias para o recebimento do credito tributa",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 25,
+      "impactTags": [
+        "caixa",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Impacto no caixa",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 47,
+      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
+      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
+      "whyItMatters": "pode alterar fluxo de caixa e precificação",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 27' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 27' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ICMS no Diário do Executivo — 23/12/2026, p. 27'."
+      }
+    },
+    {
+      "id": "a9da3ded612a2594",
+      "title": "Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 14",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A14%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 14
+      },
+      "category": "legislacao",
+      "summary": "30 (trinta) dias, a contar da data desta publicacao, o Pagamento/Parcelamento/Impugnacao do credito tributario constituido mediante o Auto de Infracao (e-PTA) a seguir relacionado, lavrado pela Delegacia Fiscal",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 24,
+      "impactTags": [
+        "caixa",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Impacto no caixa",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 46,
+      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
+      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
+      "whyItMatters": "pode alterar fluxo de caixa e precificação",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 14' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 14' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 14'."
+      }
+    },
+    {
+      "id": "8c8f015fb78096c8",
+      "title": "Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 15",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A15%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 15
+      },
+      "category": "legislacao",
+      "summary": "de 30 (trinta) dias, a contar desta publicacao, o pagamento, parcelamento ou impugnacao do credito tributario constituido por meio do Auto de Infracao (e-PTA) abaixo relacionado, lavrado pela Delegacia Fiscal",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 24,
+      "impactTags": [
+        "caixa",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Impacto no caixa",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 46,
+      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
+      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
+      "whyItMatters": "pode alterar fluxo de caixa e precificação",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 15' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 15' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 15'."
+      }
+    },
+    {
+      "id": "a9eec921da192a55",
+      "title": "Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 46",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A46%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 46
+      },
+      "category": "reforma",
+      "summary": "os impactos decorrentes da Reforma Tributaria e promover a adequacao institucional ao novo sistema tributario Art 2 Compete ao Grupo de Trabalho: I identificar e avaliar os impactos da Reforma Tributaria sobre",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 20,
+      "impactTags": [
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 38,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 46' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 46' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 46'."
+      }
+    },
+    {
+      "id": "95ac68373219894e",
+      "title": "Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 51",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A51%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 51
+      },
+      "category": "municipal",
+      "summary": "Determina instauracao de Processo Administrativo de Constituicao e Cobranca de Credito Estadual Nao Tributario e designa Comissao Responsavel A Presidente da Fundacao Centro de Hematologia e Hemoterapia do Esta",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [
+        "caixa",
+        "risco",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Impacto no caixa",
+        "Risco fiscal",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 50,
+      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
+      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
+      "whyItMatters": "pode alterar fluxo de caixa e precificação",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 51' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 51' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 51'."
+      }
+    },
+    {
+      "id": "8fbc24cc95a511a3",
+      "title": "Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 68",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A68%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 68
+      },
+      "category": "reforma",
+      "summary": "GV CNPJ n 33 641 663/0001- 44 Objeto: Prestacao de servicos de consultoria especializada em Direito Tributario, Direito Regulatorio e analise economico-financeira para avaliar os impactos da Reforma Tributaria",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 20,
+      "impactTags": [
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 38,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 68' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 68' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 23/12/2026, p. 68'."
+      }
+    },
+    {
+      "id": "2e4e619934da4ceb",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 49",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A49%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 49
+      },
+      "category": "legislacao",
+      "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 13,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 49' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 49' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 49'."
+      }
+    },
+    {
+      "id": "a23a664e2e0068fe",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 59",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A59%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 59
+      },
+      "category": "legislacao",
+      "summary": "cnico favoravel atestando os requisitos de habilitacao juridica, qualificacao tecnica, regularidade fiscal e trabalhista, quando for o caso; VIII acompanhar a apresentacao de recursos; IX convocar os CIS ha",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 13,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 59' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 59' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 59'."
+      }
+    },
+    {
+      "id": "4495f8e7a2c7c17e",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 65",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A65%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 65
+      },
+      "category": "legislacao",
+      "summary": "BPM/7 RPM); Gestor substituto: 2 Ten PM Paulo Guilherme Pereira (n 168 750-8, 53 Cia/23 BPM/7 RPM) Fiscal: 1 Ten PM Anderson Daniel Ferreira (n 125 114-9, CTPM-Divinopolis/7 RPM); Fiscal substituto: 2 Ten",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 13,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 65' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 65' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 65'."
+      }
+    },
+    {
+      "id": "1b4540100484d3cb",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 69",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A69%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 69
+      },
+      "category": "legislacao",
+      "summary": "Estadual: 4251 08 244 071 4402 0001 4 4 40 42 01 0 80 1 Assinatura: 22/12/2026 Vigencia: 1 095 dias Fiscal: Fernando Maciel Moreira, Masp: 84231-8 Processo SEI: n: 1480 01 0003229/2026-78 EXTRATO DO TERMO D",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 13,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 69' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 69' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 69'."
+      }
+    },
+    {
+      "id": "ec7443a4cb5e9035",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 70",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A70%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 70
+      },
+      "category": "legislacao",
+      "summary": "a Estadual: 4251 08 244 071 4402 0001 4 4 40 42 01 0 80 1 Assinatura: 22/12/2026 Vigencia: 730 dias Fiscal: Maria Aparecida Buluca, Masp: 163 775 Processo SEI: n: 1480 01 0007258/2026-32 3 cm -22 2293690 -",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 13,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 70' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 70' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 70'."
+      }
+    },
+    {
+      "id": "702896feee7343d3",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 71",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A71%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 71
+      },
+      "category": "aduaneiro",
+      "summary": "CAO E/OU INTELIGENCIA ARTIFICAL 1 lugar: e-COMEXT - Sistema de Comercio Exterior 2 lugar: Minerador Fiscal: IA no combate a sonegacao 3 lugar: Publicacao Automatizada de Dados Abertos RODRIGO FERREIRA MATIA",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 17,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 17,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 71' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 71' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 71'."
+      }
+    },
+    {
+      "id": "3f55364a7793ff7e",
+      "title": "Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 73",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A73%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 73
+      },
+      "category": "legislacao",
+      "summary": "ologica de sua aplicacao; IV - Demais debitos incidentes sobre o veiculo; 17 8 - Resgatado o debito fiscal, havendo insuficiencia de numerario para a liquidacao dos demais debitos, o DETRAN/MG mante-los-a e",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 13,
+      "impactTags": [
+        "risco",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Risco fiscal",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 33,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
+      "whyItMatters": "reduz exposição fiscal e contencioso",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 73' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 73' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 23/12/2026, p. 73'."
+      }
+    },
+    {
+      "id": "745e843c8ce7f240",
+      "title": "Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 4",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331596%2C%22paginaSelecionada%22%3A4%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331596,
+        "pagina": 4
+      },
+      "category": "municipal",
+      "summary": "Vigen- cia: 03 meses Gestor do Contrato: Sra Gislene Ferreira Silva Ribeiro, (matricula n 200 030), Fiscal Sra Rayene Frade Cunha Maciel, (matri- cula n 200 023) 6 cm -22 2293742 - 1 Ingai Prefeitura Munici",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 16,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 16,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 4' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 4' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 4'."
+      }
+    },
+    {
+      "id": "c9625dba8f0b2fe0",
+      "title": "Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 7",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331596%2C%22paginaSelecionada%22%3A7%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331596,
+        "pagina": 7
+      },
+      "category": "municipal",
+      "summary": "informatica na gestao do ISSQN, com licenca de uso de Software, atraves da disponibilizacao da Nota Fiscal de Servico Eletronica, Controle dos Servicos Toma- dos, Declaracao Eletronica de Servicos Financeir",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 21,
+      "impactTags": [
+        "obrigacao",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Obrigação acessória",
+        "Oportunidade consultiva"
+      ],
+      "priority": "baixa",
+      "opportunityScore": 31,
+      "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 7' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 7' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário dos Municípios Mineiros — 23/12/2026, p. 7'."
+      }
+    },
+    {
+      "id": "98d762379c6968be",
+      "title": "Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 11",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A11%2C%22textoPesquisa%22%3A%22taxa%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 11
+      },
+      "category": "legislacao",
+      "summary": "correcao monetaria pelo IPCA-E ate a citacao e juros e atualizacao apos a citacao com incidencia da taxa SELIC 2 RESOLVE: 2 1 Promover a servidora n 165 448-2, Alice Latife El Ajami, titular do cargo efet",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 11,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 11,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 11' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 11' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 11'."
+      }
+    },
+    {
+      "id": "80aedb89a3c30f7d",
+      "title": "Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 24",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A24%2C%22textoPesquisa%22%3A%22taxa%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 24
+      },
+      "category": "legislacao",
+      "summary": "e de Comprovacao Exercicio 2027 1 bimestre 2 bimestre 3 bimestre 4 bimestre 5 bimestre 6 bimestre 1 Taxa de Ocupacao Hospitalar 85% 85% 85% 85% 85% 85% 1)Para fins de calculo do indicador serao considerad",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 11,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 11,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 24' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 24' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 24'."
+      }
+    },
+    {
+      "id": "60681c9b0440673f",
+      "title": "Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 25",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A25%2C%22textoPesquisa%22%3A%22taxa%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 25
+      },
+      "category": "legislacao",
+      "summary": "miNaS GeraiS Diario Do executivo quarta-feira, 23 De Dezembro De 2026 25 3 Taxa de Servidores Capacitados com 20h em Atividades de Educacao Permanente e Continuada 5% 15% 25% 30% 35% 40% 1) Para fins de c",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 20,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 20,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 25' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 25' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 25'."
+      }
+    },
+    {
+      "id": "ffd11a05592ab93a",
+      "title": "Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 76",
+      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-23T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331595%2C%22paginaSelecionada%22%3A76%2C%22textoPesquisa%22%3A%22taxa%22%7D",
+      "source": "Diário Oficial de Minas Gerais",
+      "sourceRecord": {
+        "idJornal": 331595,
+        "pagina": 76
+      },
+      "category": "legislacao",
+      "summary": "020-83 Objeto: Prorrogacao do prazo por 12 (doze) meses para os pagamentos das parcelas B, C e D da Taxa de Cessao disposta na CLAUSULA QUINTA - DA REMUNERACAO item I do contrato original, passando a vigo",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 11,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 11,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 76' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 76' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de taxa no Diário do Executivo — 23/12/2026, p. 76'."
+      }
+    },
+    {
       "id": "35af13f60fe95d97",
       "title": "Receita e CGIBS lançam 5 atos para implementar reforma tributária - noticiasdoplanalto.com.br",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM3VuenYwOGw2WXliWHFiRTBkajE5M0JoeFpIR1BnMWprQTNjbWpuWUhVcUtSQklzaDhLamVTQ0V3M0xwOXJRMk5kaW45OXdBRzVuaDFoa2pVUDBzMldDZElrZWpaR0ZlWi1jLWRBTXYwVUo4UmVodWhWbEQtOUtaeTVsQmFGeVdoQ3BJNU1rakNVT3d1SUlDUURZcWJSc3RiMUE?oc=5",
@@ -40,7 +748,7 @@
       "summary": "Receita e CGIBS lançam 5 atos para implementar reforma tributária noticiasdoplanalto.com.br",
       "publishedAt": "2026-12-22T23:24:22+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -70,7 +778,7 @@
       "summary": "Ministro pondera que, há apenas três dias, o colegiado do STF referendou uma liminar no sentido de não adiar o início da reforma",
       "publishedAt": "2026-12-22T21:39:54+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 30,
       "impactTags": [
         "risco",
@@ -104,7 +812,7 @@
       "summary": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária Bahia Na Política",
       "publishedAt": "2026-12-22T18:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -134,7 +842,7 @@
       "summary": "Veja como avaliar finanças, custos, tributos, mercado e riscos para definir metas e preparar a empresa para 2027. Leia mais em https://www.contabeis.com.br/noticias/81450/planejamento-2027-5-analises-essenciais-para-as-empresas/",
       "publishedAt": "2026-12-22T17:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 15,
       "impactTags": [
         "oportunidade"
@@ -162,7 +870,7 @@
       "summary": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
       "publishedAt": "2026-12-22T15:29:24+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [
         "reforma",
@@ -192,7 +900,7 @@
       "summary": "Conciliações, estoques, provisões e obrigações fiscais estão entre os pontos que contadores devem revisar antes de fechar o balanço de 2026. Leia mais em https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
       "publishedAt": "2026-12-22T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [
         "oportunidade"
@@ -220,7 +928,7 @@
       "summary": "Mesmo com adiamento, Receita e CGIBS detalham cobrança de CBS e IBS em 5 atos BPMoney",
       "publishedAt": "2026-12-22T13:54:14+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "risco",
@@ -252,7 +960,7 @@
       "summary": "Reforma Tributária: atos da Receita e do CGIBS regulamentam CBS e IBS, com destaque para operações imobiliárias Confederação Nacional de Municípios (CNM)",
       "publishedAt": "2026-12-22T13:50:03+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 48,
       "impactTags": [
         "reforma",
@@ -282,7 +990,7 @@
       "summary": "Receita e CGIBS publicam 5 atos sobre a reforma tributária A Crítica de Campo Grande",
       "publishedAt": "2026-12-22T13:03:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -312,7 +1020,7 @@
       "summary": "Reforma tributária tem 5 novos atos sobre a CBS e o IBS ISTOÉ DINHEIRO",
       "publishedAt": "2026-12-22T11:58:04+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "reforma",
@@ -343,7 +1051,7 @@
       "publishedAt": "2026-12-22T11:34:12+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 23,
+      "score": 12,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -352,8 +1060,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 41,
+      "priority": "baixa",
+      "opportunityScore": 30,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -372,7 +1080,7 @@
       "summary": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária InfoMoney",
       "publishedAt": "2026-12-22T11:17:14+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -402,7 +1110,7 @@
       "summary": "Receita e CGIBS publicam cinco atos para operacionalizar reforma tributária Tribuna do Sertão",
       "publishedAt": "2026-12-22T10:37:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -432,7 +1140,7 @@
       "summary": "Pasta afirma que julgamento em 1ª instância não deve prevalecer",
       "publishedAt": "2026-12-22T09:48:40+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "risco",
@@ -466,7 +1174,7 @@
       "summary": "Carlos Alberto, o Olodum, governa a cidade de Itumirim, preside o CIM-BR e virou voz dos pequenos municípios na reforma tributária Ultima Hora Online",
       "publishedAt": "2026-12-22T04:30:48+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -497,7 +1205,7 @@
       "publishedAt": "2026-12-22T01:06:41+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 78,
+      "score": 42,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -507,7 +1215,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "alta",
-      "opportunityScore": 96,
+      "opportunityScore": 60,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -526,7 +1234,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal transforma mercadorias apreendidas em oportunidades e fortalece a formação contábil na Universidade Federal do Rio Grande do Norte",
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 17,
       "impactTags": [
         "oportunidade"
@@ -559,7 +1267,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Perdão de dívidas do MEI pela PGFN será automático",
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -601,11 +1309,11 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -629,11 +1337,11 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -657,7 +1365,7 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 18,
+      "score": 10,
       "impactTags": [
         "obrigacao",
         "oportunidade"
@@ -667,7 +1375,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "baixa",
-      "opportunityScore": 28,
+      "opportunityScore": 20,
       "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -691,11 +1399,11 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 16,
+      "score": 8,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 16,
+      "opportunityScore": 8,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -719,11 +1427,11 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -747,11 +1455,11 @@
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 14,
+      "score": 6,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 14,
+      "opportunityScore": 6,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -759,40 +1467,6 @@
         "linkedin": "Explique o impacto de 'Ocorrência de taxa no Diário dos Municípios Mineiros — 22/12/2026, p. 9' para empresas e contabilidades, com orientação prática e CTA consultivo.",
         "reels": "Use 'Ocorrência de taxa no Diário dos Municípios Mineiros — 22/12/2026, p. 9' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
         "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de taxa no Diário dos Municípios Mineiros — 22/12/2026, p. 9'."
-      }
-    },
-    {
-      "id": "e2fbeb348222fa17",
-      "title": "Ocorrência de ITCD no Diário do Executivo — 22/12/2026, p. 9",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-22T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331591%2C%22paginaSelecionada%22%3A9%2C%22textoPesquisa%22%3A%22ITCD%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331591,
-        "pagina": 9
-      },
-      "category": "legislacao",
-      "summary": "scal, nos termos do inciso I do art 69 do RPTA/ MG, aprovado pelo Decreto 44 747/2008, referente ao ITCD apurado na Declaracao de Bens e Direitos DBD, protocolada no SIARE/e- ITCD, abaixo informada Requis",
-      "publishedAt": "2026-12-22T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 18,
-      "impactTags": [
-        "obrigacao",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Obrigação acessória",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 28,
-      "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de ITCD no Diário do Executivo — 22/12/2026, p. 9' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de ITCD no Diário do Executivo — 22/12/2026, p. 9' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ITCD no Diário do Executivo — 22/12/2026, p. 9'."
       }
     },
     {
@@ -805,7 +1479,7 @@
       "publishedAt": "2026-12-21T23:02:30+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 12,
+      "score": 6,
       "impactTags": [
         "judicial",
         "oportunidade"
@@ -815,7 +1489,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "baixa",
-      "opportunityScore": 22,
+      "opportunityScore": 16,
       "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -834,7 +1508,7 @@
       "summary": "Reforma Tributária: Sindasp discute mudanças no comércio exterior FecomercioSP",
       "publishedAt": "2026-12-21T21:15:27+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "reforma",
@@ -864,7 +1538,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Nota Fiscal Mineira entrega prêmio de R$ 1 milhão a ganhador de Ibirité",
       "publishedAt": "2026-12-21T18:50:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -900,7 +1574,7 @@
       "summary": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
       "publishedAt": "2026-12-21T18:45:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 33,
       "impactTags": [
         "risco",
@@ -932,7 +1606,7 @@
       "summary": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
       "publishedAt": "2026-12-21T18:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -1094,7 +1768,7 @@
       "summary": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais em https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
       "publishedAt": "2026-12-21T15:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 62,
       "impactTags": [
         "reforma",
@@ -1158,7 +1832,7 @@
       "summary": "Conciliações pendentes, estoques incorretos e provisões esquecidas podem distorcer o balanço. Veja cinco erros para evitar no fechamento anual. Leia mais em https://www.contabeis.com.br/noticias/80368/fechamento-contabil-5-erros-que-empresas-devem-evitar-em-2026/",
       "publishedAt": "2026-12-21T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [
         "oportunidade"
@@ -1218,7 +1892,7 @@
       "summary": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
       "publishedAt": "2026-12-21T13:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 16,
       "impactTags": [
         "obrigacao",
@@ -1312,7 +1986,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal participa de operação que apreende 3,5 toneladas de drogas no Piauí",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1341,7 +2015,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal retém ônibus de “turismo” com cerca de R$ 1 milhão em mercadorias irregulares",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1370,7 +2044,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal divulga resultado do Exame de Qualificação Técnica para Despachante Aduaneiro",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -1400,7 +2074,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Portaria da PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [],
       "impactLabels": [],
@@ -1432,7 +2106,7 @@
       "summary": "RECEITA RECUPERA R$ 30 BILHÕES EM NEGOCIAÇÕES TRIBUTÁRIAS O Impacto",
       "publishedAt": "2026-12-20T20:09:06+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 11,
       "impactTags": [
         "risco",
@@ -1496,7 +2170,7 @@
       "summary": "Bloqueio bancário na execução fiscal e a proteção dos 40 salários mínimos Consultor Jurídico",
       "publishedAt": "2026-12-20T18:24:12+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 10,
       "impactTags": [
         "judicial",
@@ -1556,7 +2230,7 @@
       "summary": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
       "publishedAt": "2026-12-20T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 16,
       "impactTags": [
         "reforma",
@@ -1586,7 +2260,7 @@
       "summary": "Receita abre a consulta ao lote residual do IRPF em 22 de dezembro. Confira quem pode receber, quando ocorre o pagamento e como corrigir falhas no crédito. Leia mais em https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
       "publishedAt": "2026-12-20T13:30:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 15,
       "impactTags": [
         "caixa",
@@ -1616,7 +2290,7 @@
       "summary": "Foto: Jonyl Badana / Unsplash · Licença Unsplash Receita Federal esclarece que valores da Lei Rouanet e de Termos de Execução Cultural não integram a receita bruta, desde que cumpram condições específicas. Leia mais em https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
       "publishedAt": "2026-12-20T13:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 21,
       "impactTags": [
         "oportunidade"
@@ -1644,7 +2318,7 @@
       "summary": "O INSS alerta para golpes da prova de vida e orienta beneficiários a identificar mensagens falsas e consultar pendências pelos canais oficiais. Leia mais em https://www.contabeis.com.br/noticias/81819/prova-de-vida-inss-alerta-para-golpes-contra-beneficiarios/",
       "publishedAt": "2026-12-20T12:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1668,7 +2342,7 @@
       "summary": "Carf derruba cobrança de Cide contra Apple JOTA Info",
       "publishedAt": "2026-12-20T10:12:48+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 12,
       "impactTags": [
         "risco",
@@ -1698,7 +2372,7 @@
       "summary": "Arbitragem tributária no CTN JOTA Info",
       "publishedAt": "2026-12-20T08:30:43+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 11,
       "impactTags": [
         "risco",
@@ -1728,7 +2402,7 @@
       "summary": "Governo e empresas fecham acordo, e adiamento da reforma tributária agora depende do STF A Crítica de Campo Grande",
       "publishedAt": "2026-12-19T22:06:32+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "risco",
@@ -1762,7 +2436,7 @@
       "summary": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS Comitê Gestor do IBS",
       "publishedAt": "2026-12-19T19:04:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -1792,7 +2466,7 @@
       "summary": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS Comitê Gestor do IBS",
       "publishedAt": "2026-12-19T19:04:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -1822,7 +2496,7 @@
       "summary": "Governo propõe adiar cobrança da reforma tributária para março Poder360",
       "publishedAt": "2026-12-19T18:54:38+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "risco",
@@ -1854,7 +2528,7 @@
       "summary": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais em https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
       "publishedAt": "2026-12-19T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 22,
       "impactTags": [
         "obrigacao",
@@ -1884,7 +2558,7 @@
       "summary": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
       "publishedAt": "2026-12-19T12:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 21,
       "impactTags": [
         "caixa",
@@ -1921,11 +2595,11 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 17,
+      "score": 9,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 17,
+      "opportunityScore": 9,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -1949,7 +2623,7 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 19,
+      "score": 5,
       "impactTags": [
         "caixa",
         "risco",
@@ -1960,8 +2634,8 @@
         "Risco fiscal",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 56,
+      "priority": "media",
+      "opportunityScore": 42,
       "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
       "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
       "whyItMatters": "pode alterar fluxo de caixa e precificação",
@@ -1985,7 +2659,7 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 24,
+      "score": 10,
       "impactTags": [
         "caixa",
         "oportunidade"
@@ -1995,7 +2669,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "media",
-      "opportunityScore": 46,
+      "opportunityScore": 32,
       "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
       "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
       "whyItMatters": "pode alterar fluxo de caixa e precificação",
@@ -2019,11 +2693,11 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2047,11 +2721,11 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2075,11 +2749,11 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2103,7 +2777,7 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 24,
+      "score": 10,
       "impactTags": [
         "obrigacao",
         "oportunidade"
@@ -2112,8 +2786,8 @@
         "Obrigação acessória",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 34,
+      "priority": "baixa",
+      "opportunityScore": 20,
       "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2137,7 +2811,7 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 24,
+      "score": 10,
       "impactTags": [
         "obrigacao",
         "oportunidade"
@@ -2146,8 +2820,8 @@
         "Obrigação acessória",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 34,
+      "priority": "baixa",
+      "opportunityScore": 20,
       "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2171,7 +2845,7 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 24,
+      "score": 10,
       "impactTags": [
         "obrigacao",
         "oportunidade"
@@ -2180,8 +2854,8 @@
         "Obrigação acessória",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 34,
+      "priority": "baixa",
+      "opportunityScore": 20,
       "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2205,11 +2879,11 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2233,11 +2907,11 @@
       "publishedAt": "2026-12-19T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -2245,68 +2919,6 @@
         "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 19/12/2026, p. 37' para empresas e contabilidades, com orientação prática e CTA consultivo.",
         "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 19/12/2026, p. 37' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
         "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 19/12/2026, p. 37'."
-      }
-    },
-    {
-      "id": "e26d9079ec055d5b",
-      "title": "Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 12",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-19T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331584%2C%22paginaSelecionada%22%3A12%2C%22textoPesquisa%22%3A%22ITCD%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331584,
-        "pagina": 12
-      },
-      "category": "legislacao",
-      "summary": "scal, nos termos do inciso I do art 69 do RPTA/ MG, aprovado pelo Decreto 44 747/2008, referente ao ITCD apurado na Declaracao de Bens e Direitos DBD, protocolada no SIARE/e- ITCD, abaixo informada Requis",
-      "publishedAt": "2026-12-19T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 18,
-      "impactTags": [
-        "obrigacao",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Obrigação acessória",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 28,
-      "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 12' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 12' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 12'."
-      }
-    },
-    {
-      "id": "33ac73fc958f0c19",
-      "title": "Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 13",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-12-19T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331584%2C%22paginaSelecionada%22%3A13%2C%22textoPesquisa%22%3A%22ITCD%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331584,
-        "pagina": 13
-      },
-      "category": "legislacao",
-      "summary": "o do Portal de Servicos e Atendimento SEF, no endereco https://atendimento2 fazenda mg gov br/csm > ITCD > PTA Eletronico Auto de Infracao Para acessar o processo entrar no site da fazenda atraves do link",
-      "publishedAt": "2026-12-19T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 18,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 18,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 13' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 13' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ITCD no Diário do Executivo — 19/12/2026, p. 13'."
       }
     },
     {
@@ -2318,7 +2930,7 @@
       "summary": "Programa da Paraíba oferece descontos de até 100% em multas e juros para débitos de ICMS . Leia mais em https://www.contabeis.com.br/noticias/81952/refis-do-icms-2026-termina-nesta-sexta-feira-18/",
       "publishedAt": "2026-12-18T19:15:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 16,
       "impactTags": [],
       "impactLabels": [],
@@ -2342,7 +2954,7 @@
       "summary": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
       "publishedAt": "2026-12-18T19:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -2366,7 +2978,7 @@
       "summary": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
       "publishedAt": "2026-12-18T18:30:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -2396,7 +3008,7 @@
       "summary": "Reporto: Receita e CGIBS regulamentam transferência de bens Portal Contábeis",
       "publishedAt": "2026-12-18T14:30:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 10,
       "impactTags": [
         "reforma",
@@ -2426,7 +3038,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -2458,7 +3070,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal terá ajuste em sua estrutura organizacional",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2487,7 +3099,7 @@
       "summary": "Carf aprova oito novas súmulas sobre matéria tributária; veja os enunciados Migalhas",
       "publishedAt": "2026-12-17T21:01:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 22,
       "impactTags": [
         "risco",
@@ -2517,7 +3129,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: SEF/MG é destaque no Prêmio Inova 2026 e sobe ao pódio com os 4 projetos inscritos",
       "publishedAt": "2026-12-17T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -2550,7 +3162,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: SEF/MG automatiza autorização para facilitar pagamento do ICMS/ST",
       "publishedAt": "2026-12-17T14:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 30,
       "impactTags": [
         "oportunidade"
@@ -2585,7 +3197,7 @@
       "summary": "Receita e CGIBS flexibilizam pagamento de IBS e CBS em 2027 Migalhas",
       "publishedAt": "2026-12-17T11:35:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -2615,7 +3227,7 @@
       "summary": "Contencioso tributário brasileiro e uma leitura a partir do relatório da OCDE JOTA Info",
       "publishedAt": "2026-12-17T08:25:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -2645,7 +3257,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2677,7 +3289,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal amplia lista de benefícios tributários da Dirbi",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -2716,7 +3328,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal apreende mais de 63 toneladas de mochilas falsificadas em portos do Rio de Janeiro",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2745,7 +3357,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [],
       "impactLabels": [],
@@ -2776,7 +3388,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal viabiliza transações tributárias de aproximadamente R$ 30 bilhões com os Grupos Americanas e Raízen",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -2805,7 +3417,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal recebe missão da OMA para fortalecimento do controle de bens sensíveis",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2834,7 +3446,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2865,7 +3477,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Vitória da Fazenda Nacional contra fraudes na \"pejotização esportiva\" envolvendo ex-jogador Diego Ribas",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -2895,7 +3507,7 @@
       "summary": "Reforma Tributária: Receita Federal e CGIBS informam ajuste temporário no retorno do Fechamento Mensal da DeRE LegisWeb",
       "publishedAt": "2026-12-16T19:56:52+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -2925,7 +3537,7 @@
       "summary": "Com cronograma da reforma mantido pelo STF, TJMS atua na comissão nacional que desenha o novo contencioso tributário Enfoque MS",
       "publishedAt": "2026-12-16T19:52:07+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -2957,7 +3569,7 @@
       "summary": "Reforma Tributária: Publicado Ato conjunto RFB/CGIBS Nº 12, de 9 de dezembro de 2026 LegisWeb",
       "publishedAt": "2026-12-16T19:21:52+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -2988,7 +3600,7 @@
       "publishedAt": "2026-12-16T14:43:07+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 21,
+      "score": 15,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -2998,7 +3610,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "media",
-      "opportunityScore": 39,
+      "opportunityScore": 33,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -3017,7 +3629,7 @@
       "summary": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 Governo Federal",
       "publishedAt": "2026-12-16T12:47:27+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -3048,7 +3660,7 @@
       "publishedAt": "2026-12-16T12:26:44+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 40,
+      "score": 24,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -3057,8 +3669,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 58,
+      "priority": "media",
+      "opportunityScore": 42,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -3077,7 +3689,7 @@
       "summary": "STJ rejeita recurso da Fazenda Nacional e reconhece efeitos extintivos da transação tributária com utilização de prejuízo fiscal e base negativa da CSLL Contadores.cnt.br",
       "publishedAt": "2026-12-16T12:09:55+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 30,
       "impactTags": [
         "risco",
@@ -3109,7 +3721,7 @@
       "summary": "CARF mantém glosa de imposto pago no exterior por ausência de controle na Parte B do LALUR e de prova substitutiva Contadores.cnt.br",
       "publishedAt": "2026-12-16T12:09:55+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 17,
       "impactTags": [
         "risco",
@@ -3139,7 +3751,7 @@
       "summary": "Derrota no Carf não encerra disputa bilionária do Itaú Capital Aberto",
       "publishedAt": "2026-12-16T10:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 12,
       "impactTags": [
         "risco",
@@ -3169,7 +3781,7 @@
       "summary": "Carf condena Itaú a pagar R$ 1,2 bilhão de impostos sonegados Metrópoles",
       "publishedAt": "2026-12-16T05:51:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 12,
       "impactTags": [
         "risco",
@@ -3199,7 +3811,7 @@
       "summary": "Publicação monitorada em Receita Federal: Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 25,
       "impactTags": [
         "oportunidade"
@@ -3237,7 +3849,7 @@
       "summary": "Publicação monitorada em Receita Federal: Programa Conheça Nossa Aduana recebe estudantes da Faculdade Asces de Caruaru no Porto de Suape",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -3266,7 +3878,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 37,
       "impactTags": [
         "reforma",
@@ -3304,7 +3916,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN atualiza identidade visual do Regularize",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -3335,7 +3947,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Governo de Minas paga R$ 105,7 milhões do Propag à União",
       "publishedAt": "2026-12-15T19:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -3369,7 +3981,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: SEF integra operação de combate a esquema de sonegação fiscal e ocultação de patrimônio no Vale do Rio Doce",
       "publishedAt": "2026-12-15T15:20:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 33,
       "impactTags": [
         "oportunidade"
@@ -3403,7 +4015,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos Fenafisco",
       "publishedAt": "2026-12-15T13:16:33+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -3433,7 +4045,7 @@
       "summary": "Reforma Tributária: ato reúne regras de 18 documentos fiscais Portal Contábeis",
       "publishedAt": "2026-12-15T12:30:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 22,
       "impactTags": [
         "reforma",
@@ -3463,7 +4075,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Governo de Minas divulga datas de vencimentos e valores do IPVA 2027",
       "publishedAt": "2026-12-15T09:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 27,
       "impactTags": [
         "oportunidade"
@@ -3498,8 +4110,8 @@
       "summary": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos Sistema FENACON",
       "publishedAt": "2026-12-15T04:57:58+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-22T23:09:01.650236+00:00",
-      "score": 12,
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 18,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -3508,8 +4120,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "baixa",
-      "opportunityScore": 30,
+      "priority": "media",
+      "opportunityScore": 36,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -3528,7 +4140,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal e CNJ firmam parceria para ampliar o alcance social da destinação de mercadorias apreendidas",
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -3557,7 +4169,7 @@
       "summary": "Publicação monitorada em Receita Federal: Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 49,
       "impactTags": [
         "reforma",
@@ -3597,7 +4209,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal conclui Operação Panaceia com mais de R$ 2,5 bilhões em créditos tributários lançados",
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -3626,7 +4238,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -3658,7 +4270,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -3688,8 +4300,8 @@
       "summary": "Reforma Tributária: ato regulamenta a emissão de documentos fiscais eletrônicos do IBS e da CBS Confederação Nacional de Municípios (CNM)",
       "publishedAt": "2026-12-14T20:57:23+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-22T23:09:01.650236+00:00",
-      "score": 27,
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 43,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -3698,8 +4310,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 45,
+      "priority": "alta",
+      "opportunityScore": 61,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -3718,7 +4330,7 @@
       "summary": "Arbitragem no contencioso tributário: desafios e lições da prática societária Monitor Mercantil",
       "publishedAt": "2026-12-14T20:55:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -3748,7 +4360,7 @@
       "summary": "Prefeitos de MG cobram revisão do pacto federativo após reforma tributária CNN Brasil",
       "publishedAt": "2026-12-14T16:18:49+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "reforma",
@@ -3778,7 +4390,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Prêmio de R$ 1 milhão da Nota Fiscal Mineira sai para morador de Ibirité",
       "publishedAt": "2026-12-14T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -3842,7 +4454,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos Governo Federal",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -3872,7 +4484,7 @@
       "summary": "Reforma Tributária ameaça receitas de municípios mineradores Portal BE News",
       "publishedAt": "2026-12-11T12:33:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -3902,7 +4514,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN celebra acordo de R$ 271 milhões com Atlético Mineiro",
       "publishedAt": "2026-12-11T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -3933,7 +4545,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Fazenda confirma permanência de Anelize Almeida à frente da PGFN",
       "publishedAt": "2026-12-11T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -3963,7 +4575,7 @@
       "publishedAt": "2026-12-10T20:02:33+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 33,
+      "score": 17,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -3973,7 +4585,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "media",
-      "opportunityScore": 51,
+      "opportunityScore": 35,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -3993,7 +4605,7 @@
       "publishedAt": "2026-12-10T20:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 40,
+      "score": 18,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -4002,8 +4614,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 58,
+      "priority": "media",
+      "opportunityScore": 36,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -4022,7 +4634,7 @@
       "summary": "MP define alíquotas provisórias do Imposto Seletivo para 2027, de 0,5% sobre apostas a 66,7% sobre cigarros. Veja o que muda e a análise do IBPT ao UOL. O post Reforma tributária merece apoio, e a conta do governo merece cobrança apareceu primeiro em IBPT Instituto .",
       "publishedAt": "2026-12-10T19:41:16+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 44,
       "impactTags": [
         "risco",
@@ -4055,7 +4667,7 @@
       "publishedAt": "2026-12-10T16:47:09+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 48,
+      "score": 26,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -4064,8 +4676,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 66,
+      "priority": "media",
+      "opportunityScore": 44,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -4084,7 +4696,7 @@
       "summary": "Advogada começou como estagiária no escritório em 2011 e entra na sociedade em 1º.jan.2027. O Demarest promoveu outras 3 advogadas. O post Karen Teruya é a nova sócia da área tributária do Demarest apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:08:32+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -4114,7 +4726,7 @@
       "summary": "Advogada atua em casos estratégicos no STF e no STJ, em Brasília. O escritório anunciou outros 4 novos sócios. O post Janaína Castro é promovida a sócia da área tributária do Machado Meyer apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:08:30+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "risco",
@@ -4148,7 +4760,7 @@
       "summary": "Em notas enviadas ao ministro Dias Toffoli, o Fisco rebate as 12 omissões apontadas por CNA, CNC e CNT e lista os atos que ainda serão publicados em dezembro. O post Adiar a reforma tributária por 1 ano tira R$ 65,46 bilhões da União, diz Receita ao STF apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:05:04+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "risco",
@@ -4182,7 +4794,7 @@
       "summary": "Por Gabriel Benevides, de Brasília O Senado Federal aprovou nesta 5ª feira (10.dez.2026) uma proposta de emenda à Constituição (PEC […] O post Senado aprova PEC que mantém IPI nos produtos do Imposto Seletivo no início de 2027 apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:01:17+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 50,
       "impactTags": [
         "reforma",
@@ -4212,7 +4824,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Operação 'Pano de Fundo' desarticula esquema de sonegação no setor têxtil em Betim",
       "publishedAt": "2026-12-10T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 22,
       "impactTags": [
         "oportunidade"
@@ -4246,7 +4858,7 @@
       "summary": "Por Leonardo Alexandre A Receita Federal atualizou o Perguntas e Respostas do Adicional da CSLL (Contribuição Social sobre o Lucro […] O post Receita amplia Perguntas e Respostas do Adicional da CSLL com novas explicações apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T13:57:06+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 38,
       "impactTags": [
         "reforma",
@@ -4276,7 +4888,7 @@
       "summary": "Por Enzo Bernardes, de Brasília A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) publicaram […] O post Receita Federal e Comitê Gestor do IBS postergam pagamento de CBS e IBS sobre importações por remessas internacionais apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T13:46:58+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 68,
       "impactTags": [
         "reforma",
@@ -4306,8 +4918,8 @@
       "summary": "Por Gabriel Benevides e Enzo Bernardes, de Brasília A Câmara dos Deputados aprovou na noite desta 4ª feira (9.dez.2026) o […] O post Câmara aprova IRRF de 5% sobre LCI/LCA, Cide sobre big techs e 25% de CSLL sobre bancos apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T01:26:42+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-22T23:09:01.650236+00:00",
-      "score": 17,
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 33,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -4317,7 +4929,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "media",
-      "opportunityScore": 35,
+      "opportunityScore": 51,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -4336,8 +4948,8 @@
       "summary": "Por Gabriel Benevides, de Brasília A Câmara dos Deputados aprovou nesta 4ª feira (9.dez.2026) o texto-base do projeto de lei […] O post Câmara aprova projeto com alíquotas do Imposto Seletivo; texto vai ao Senado apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T01:25:29+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-22T23:09:01.650236+00:00",
-      "score": 23,
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 45,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -4346,8 +4958,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 41,
+      "priority": "alta",
+      "opportunityScore": 63,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -4366,8 +4978,8 @@
       "summary": "Por Gabriel Benevides, de Brasília O Senado Federal aprovou na noite desta 4ª feira (9.dez.2026) a alíquota de referência de […] O post Senado aprova alíquota e CBS será de 10,5% em 2027 apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-09T22:21:27+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-22T22:55:19.547559+00:00",
-      "score": 18,
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
+      "score": 40,
       "impactTags": [
         "caixa",
         "reforma",
@@ -4378,8 +4990,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 53,
+      "priority": "alta",
+      "opportunityScore": 75,
       "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
       "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
       "whyItMatters": "pode alterar fluxo de caixa e precificação",
@@ -4398,7 +5010,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Leia a revista comemorativa dos 135 anos da SEF/MG",
       "publishedAt": "2026-12-09T18:30:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -4433,7 +5045,7 @@
       "summary": "Receita calcula perda de R$ 65,5 bilhões com adiamento da reforma tributária Canal Rural",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "reforma",
@@ -4463,7 +5075,7 @@
       "summary": "Confaz, CGIBS e Carf: Entenda o papel dos envolvidos na reforma tributária Migalhas",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 34,
       "impactTags": [
         "risco",
@@ -4493,9 +5105,9 @@
       "source": "Google News — Comitê Gestor IBS",
       "category": "reforma",
       "summary": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária Comitê Gestor do IBS",
-      "publishedAt": "2026-12-09T00:58:00+00:00",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 54,
       "impactTags": [
         "reforma",
@@ -4525,7 +5137,7 @@
       "summary": "STJ admite bloqueio de ativos antes de citação por edital em execução fiscal JOTA Info",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 15,
       "impactTags": [
         "risco",
@@ -4557,7 +5169,7 @@
       "summary": "Voto de qualidade em tempos de reforma tributária: do Carf ao CGIBS JOTA Info",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 29,
       "impactTags": [
         "risco",
@@ -4589,7 +5201,7 @@
       "summary": "Comitê Gestor escolhe segunda vice, dá posse a diretores em São Paulo e reforça perfil técnico na implementação do IBS Comitê Gestor do IBS",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 17,
       "impactTags": [
         "reforma",
@@ -4619,7 +5231,7 @@
       "summary": "STJ permite bloqueio de ativos antes de citação por edital Portal Contábeis",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 9,
       "impactTags": [
         "risco",
@@ -4651,7 +5263,7 @@
       "summary": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) para 2027 não deve passar de 9,53%. Essa é a conclusão de um estudo do IBPT, feito em parceria com a PriceTax Inteligência Tributária e divulgado nesta segunda-feira (7). O levantamento foi destaque na revista VEJA. Segundo o estudo, 9,53% é o patamar necessário […] O post Estudo do IBPT ap",
       "publishedAt": "2026-12-07T15:38:51+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "caixa",
@@ -4683,7 +5295,7 @@
       "summary": "Governo do Estado avalia a proposta de reforma tributária da União Agência Minas",
       "publishedAt": "2026-12-05T04:46:24+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "reforma",
@@ -4713,7 +5325,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: A “avó” da Nota Fiscal Mineira nasceu em 1969 e já usava sorteios para inibir a sonegação no varejo",
       "publishedAt": "2026-12-04T17:02:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 44,
       "impactTags": [
         "obrigacao",
@@ -4749,7 +5361,7 @@
       "summary": "Representantes de várias regiões do país recebem capacitações do Jornada CTAT sobre Reforma Tributária Confederação Nacional de Municípios (CNM)",
       "publishedAt": "2026-12-04T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -4779,7 +5391,7 @@
       "summary": "CNJ estuda alternativas para cobrança de dívidas tributárias antes da judicialização Portal Contabeis",
       "publishedAt": "2026-12-04T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 15,
       "impactTags": [
         "risco",
@@ -4809,7 +5421,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
       "publishedAt": "2026-12-04T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [
         "risco",
@@ -4846,7 +5458,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Juiz-forano recebe prêmio especial de R$ 135 mil da Nota Fiscal Mineira",
       "publishedAt": "2026-12-03T13:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -4882,7 +5494,7 @@
       "summary": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS Governo Federal",
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 33,
       "impactTags": [
         "reforma",
@@ -4912,7 +5524,7 @@
       "summary": "Resolução CGIBS nº 23/2026: o que mudou com o regulamento do IBS 2.0 Mattos Filho",
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 17,
       "impactTags": [
         "reforma",
@@ -4942,7 +5554,7 @@
       "summary": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária Sistema FENACON",
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -4972,7 +5584,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Secretaria de Fazenda publica resolução que estabelece valor da UFEMG para 2027",
       "publishedAt": "2026-12-02T14:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -5005,7 +5617,7 @@
       "summary": "Somente 31% das empresas estão muito satisfeitas com gestão do contencioso tributário EY",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -5035,7 +5647,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027 Mattos Filho",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -5065,7 +5677,7 @@
       "summary": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal Governo Federal",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 50,
       "impactTags": [
         "reforma",
@@ -5095,7 +5707,7 @@
       "summary": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária — Receita Federal Governo Federal",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 26,
       "impactTags": [
         "reforma",
@@ -5125,7 +5737,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Programa Comprei terá novas regras",
       "publishedAt": "2026-12-02T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -5154,7 +5766,7 @@
       "summary": "MP define alíquotas provisórias do Imposto Seletivo para 2027, de 0,5% sobre apostas a 66,7% sobre cigarros. Veja o que muda e a análise do IBPT ao UOL. O post Da guia única ao crédito tributário: o que muda para os pequenos negócios na Reforma apareceu primeiro em IBPT Instituto .",
       "publishedAt": "2026-12-01T18:29:44+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 31,
       "impactTags": [
         "caixa",
@@ -5186,7 +5798,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Balanço 2023-2026: Receita Estadual garante R$ 17,4 bilhões de arrecadação com combate à sonegação fiscal em Minas Gerais",
       "publishedAt": "2026-12-01T17:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 37,
       "impactTags": [
         "oportunidade"
@@ -5219,7 +5831,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Conselho de Contribuintes de Minas Gerais celebra 80 anos e reinaugura sede com a presença do governador",
       "publishedAt": "2026-12-01T17:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -5252,7 +5864,7 @@
       "summary": "Executivos consideram que IA generativa vai melhorar gestão do contencioso tributário EY",
       "publishedAt": "2026-12-01T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -5282,7 +5894,7 @@
       "summary": "São Paulo conquista 1º lugar no Prêmio de Eficiência Tributária agenciasp.sp.gov.br",
       "publishedAt": "2026-12-01T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 11,
       "impactTags": [
         "risco",
@@ -5312,7 +5924,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN no IV Seminário Nacional de Tributação do Agronegócio",
       "publishedAt": "2026-12-01T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -5342,7 +5954,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN apresenta iniciativas para promover equidade de gênero e raça",
       "publishedAt": "2026-11-30T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -5371,7 +5983,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Retomado atendimento na unidade da PGFN em Alagoas",
       "publishedAt": "2026-11-30T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -5432,7 +6044,7 @@
       "summary": "STJ admite bloqueio via Sisbajud antes da citação por edital em execução fiscal Migalhas",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 15,
       "impactTags": [
         "risco",
@@ -5464,7 +6076,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: R$ 1 milhão: Maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro",
       "publishedAt": "2026-11-25T13:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -5500,7 +6112,7 @@
       "summary": "Seminário da CNA debate reforma tributária e gestão fiscal no agronegócio Canal Rural",
       "publishedAt": "2026-11-25T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 29,
       "impactTags": [
         "reforma",
@@ -5530,7 +6142,7 @@
       "summary": "Live da Receita orientará sobre adesão ao Sinter/CIB para municípios AMM | Associação Mineira de Municípios",
       "publishedAt": "2026-11-25T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 7,
       "impactTags": [],
       "impactLabels": [],
@@ -5554,7 +6166,7 @@
       "summary": "Seminário | 7º Encontro Nacional dos Municípios Mineradores Brasil Mineral",
       "publishedAt": "2026-11-25T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 7,
       "impactTags": [],
       "impactLabels": [],
@@ -5662,7 +6274,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã (RS) por calamidade pública",
       "publishedAt": "2026-11-25T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -6561,7 +7173,7 @@
       "summary": "A subordinação como limite à pejotização no Carf Consultor Jurídico",
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 12,
       "impactTags": [
         "risco",
@@ -6591,7 +7203,7 @@
       "summary": "Encontro Nacional dos Municípios Mineradores debate Reforma Tributária e regulação em Belo Horizonte Brasil Inovador",
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -7731,7 +8343,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Prêmio especial de R$ 135 mil da Nota Fiscal Mineira sai para consumidor de Juiz de Fora",
       "publishedAt": "2026-11-23T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -7768,7 +8380,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Balanço 2023-2026: Nota Fiscal Mineira já distribuiu 40 mil prêmios e R$ 22 milhões",
       "publishedAt": "2026-11-23T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -8236,7 +8848,7 @@
       "summary": "Depois do PIS/Cofins: o futuro do contencioso da CBS no Carf e na Justiça JOTA Info",
       "publishedAt": "2026-11-23T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 30,
       "impactTags": [
         "risco",
@@ -8268,7 +8880,7 @@
       "summary": "MUNICÍPIOS MINERADORES | 7º Encontro Nacional começa com debate sobre impactos ambientais na mineração Brasil Mineral",
       "publishedAt": "2026-11-23T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
+      "collectedAt": "2026-12-23T10:18:44.430974+00:00",
       "score": 7,
       "impactTags": [],
       "impactLabels": [],
@@ -8460,630 +9072,6 @@
         "Caso o valor não seja resgatado em até 1 (um) ano, o contribuinte deverá solicitar pelo Portal e-CAC, acessando:"
       ],
       "trechosParciais": true
-    },
-    {
-      "id": "c3d45962b15da03d",
-      "title": "Atendimento suspenso na unidade da PGFN em Alagoas",
-      "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atendimento-suspenso-na-unidade-da-pgfn-em-alagoas",
-      "source": "PGFN Notícias",
-      "category": "receita",
-      "summary": "Publicação monitorada em PGFN Notícias: Atendimento suspenso na unidade da PGFN em Alagoas",
-      "publishedAt": "2026-11-23T00:00:00+00:00",
-      "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-23T02:30:59.685320+00:00",
-      "score": 14,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 14,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Atendimento suspenso na unidade da PGFN em Alagoas' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Atendimento suspenso na unidade da PGFN em Alagoas' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Atendimento suspenso na unidade da PGFN em Alagoas'."
-      },
-      "trechos": [
-        "O atendimento presencial na unidade da Procuradoria-Geral da Fazenda Nacional em Alagoas está suspenso devido a um incêndio ocorrido neste domingo (22). Após atuação do Corpo de Bombeiros, a área foi isolada e o sistema de alimentação de energia elétrica precisou ser desligado por medidas de segurança. Não houve vítimas.",
-        "O prédio está interditado para análise dos eventuais danos, avaliação estrutural e limpeza dos ambientes afetados pelo incêndio e demais áreas atingidas pela fuligem."
-      ],
-      "trechosParciais": true
-    },
-    {
-      "id": "2895e847e194cb4d",
-      "title": "Nuvem já concentra 73,5% dos projetos de ERP",
-      "url": "https://www.reformatributaria.com/tecnologia/nuvem-ja-concentra-735-dos-projetos-de-erp",
-      "source": "Portal Reforma Tributária",
-      "category": "reforma",
-      "summary": "Por Leonardo Alexandre Um levantamento da Panorama Consulting Group, que ouviu 170 organizações, mostra que 73,5% usam ERP em nuvem, […] O post Nuvem já concentra 73,5% dos projetos de ERP apareceu primeiro em Portal Reforma Tributária .",
-      "publishedAt": "2026-11-22T14:31:10+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 12,
-      "impactTags": [
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 30,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Nuvem já concentra 73,5% dos projetos de ERP' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Nuvem já concentra 73,5% dos projetos de ERP' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Nuvem já concentra 73,5% dos projetos de ERP'."
-      }
-    },
-    {
-      "id": "75f37c3087ce72ff",
-      "title": "Onde encontrar atendimento presencial para acessar a conta GOV.BR?",
-      "url": "https://www.contabeis.com.br/noticias/81008/onde-encontrar-atendimento-presencial-para-acessar-a-conta-gov-br",
-      "source": "Portal Contábeis",
-      "category": "municipal",
-      "summary": "Rede do MGI está presente em 265 municípios e oferece ajuda para criar, recuperar e proteger contas GOV.BR. Leia mais em https://www.contabeis.com.br/noticias/81008/onde-encontrar-atendimento-presencial-para-acessar-a-conta-gov-br/",
-      "publishedAt": "2026-11-22T13:59:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-24T09:30:30.742763+00:00",
-      "score": 7,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 7,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Onde encontrar atendimento presencial para acessar a conta GOV.BR?' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Onde encontrar atendimento presencial para acessar a conta GOV.BR?' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Onde encontrar atendimento presencial para acessar a conta GOV.BR?'."
-      }
-    },
-    {
-      "id": "59cb9d020c60a0d7",
-      "title": "STJ julgará crédito de ICMS sobre combustível usado em transporte de carga - Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ2FxZExrUEZRbTIwdmt6Vzctdk93Yml6cEg3M0VNcEpqZEdRN29JVXZIMk1pUDY1Ri1Nd1hNSXl3X2p0ZHIxbE15bnR6RExlTFM3RERUYXl0LXAwZGRPekdQRVFDc1RscnROVGpKZER3R0F1U1kzcXhVM0dxUE1JdGJ0a1NRQjRFZGdLMjZIQzlsajJKUWdsQ0luMjdWSHdkQ1piX1ZQZi0xOWdTTUlYMURKRQ?oc=5",
-      "source": "Google News — STF/STJ tributário",
-      "category": "icms",
-      "summary": "STJ julgará crédito de ICMS sobre combustível usado em transporte de carga Migalhas",
-      "publishedAt": "2026-11-22T10:01:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-24T09:30:30.742763+00:00",
-      "score": 6,
-      "impactTags": [
-        "caixa",
-        "risco",
-        "judicial",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Impacto no caixa",
-        "Risco fiscal",
-        "Decisão judicial",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 48,
-      "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
-      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
-      "whyItMatters": "pode alterar fluxo de caixa e precificação",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'STJ julgará crédito de ICMS sobre combustível usado em transporte de carga - Migalhas' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'STJ julgará crédito de ICMS sobre combustível usado em transporte de carga - Migalhas' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'STJ julgará crédito de ICMS sobre combustível usado em transporte de carga - Migalhas'."
-      }
-    },
-    {
-      "id": "264f4e1926cc55f3",
-      "title": "Carf valida IRPJ e CSLL contra a Caixa por ganho em troca de ações da Bolsa - JOTA Info",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUjNLcTNadjhrNGM1YVdHdGJLYjF2YUZMR1lTeUg5OC11UDBvWVl3OUJ5dWtoa2NISnk4a1ZuRks2SjFpZGx0QjlBWlhrd19EMTJUYk1HMXR6RUd1RXBMV2FZNGdTemhsbl9qaDZFT0t0M0lVdXV0YzFwT0k2MzJpc1NqaHRjRjlkRUdnckJLZ1hnU0VvWXVOc25jb3JwX0hZUWJRTG5IcHFwZw?oc=5",
-      "source": "Google News — CARF e contencioso",
-      "category": "carf",
-      "summary": "Carf valida IRPJ e CSLL contra a Caixa por ganho em troca de ações da Bolsa JOTA Info",
-      "publishedAt": "2026-11-22T09:27:31+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 16,
-      "impactTags": [
-        "caixa",
-        "risco",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Impacto no caixa",
-        "Risco fiscal",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 53,
-      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
-      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
-      "whyItMatters": "pode alterar fluxo de caixa e precificação",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Carf valida IRPJ e CSLL contra a Caixa por ganho em troca de ações da Bolsa - JOTA Info' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Carf valida IRPJ e CSLL contra a Caixa por ganho em troca de ações da Bolsa - JOTA Info' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Carf valida IRPJ e CSLL contra a Caixa por ganho em troca de ações da Bolsa - JOTA Info'."
-      }
-    },
-    {
-      "id": "2b4a06dbf566a3a2",
-      "title": "Ganhou, mas não levou: o Pacote Fiscal e a trava nas compensações tributárias - JOTA Info",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaXVWWXg5d2Q0VkNnNEhmSEhXWk1UMFZaZkl0ajg3cEk4T3o4d1RkbTNqQ2YwZldQdUVVbmlVbzVvQ0hzazkwZmkwejFjUE9oYlNnYzRoa3lCczNnVHNNNEZlVGFLd1dfYWcyZ2dVU0tXWHZXaGQ0V1Q0MFNfNlBQSHVPaUYxVS1NSXlSN01WZUtpcDFYeXRmRkdCT3lDMkRSMW1wSnRtX1h2NEoyOE5HV1NMeURSdGFtR25jTTlfNVI?oc=5",
-      "source": "Google News — STF/STJ tributário",
-      "category": "judicial",
-      "summary": "Ganhou, mas não levou: o Pacote Fiscal e a trava nas compensações tributárias JOTA Info",
-      "publishedAt": "2026-11-21T23:09:01+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-24T09:30:30.742763+00:00",
-      "score": 10,
-      "impactTags": [
-        "judicial",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Decisão judicial",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 20,
-      "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ganhou, mas não levou: o Pacote Fiscal e a trava nas compensações tributárias - JOTA Info' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ganhou, mas não levou: o Pacote Fiscal e a trava nas compensações tributárias - JOTA Info' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ganhou, mas não levou: o Pacote Fiscal e a trava nas compensações tributárias - JOTA Info'."
-      }
-    },
-    {
-      "id": "2c5b8d28072dfbe8",
-      "title": "Reforma Tributária: veja o que muda na rotina dos escritórios contábeis em 2027",
-      "url": "https://www.contabeis.com.br/noticias/80949/reforma-tributaria-veja-o-que-muda-na-rotina-dos-escritorios-contabeis-em-2027",
-      "source": "Portal Contábeis",
-      "category": "reforma",
-      "summary": "Entrada da CBS e implantação do IBS exigem ajustes na apuração de tributos, emissão de notas fiscais e cumprimento de obrigações. Leia mais em https://www.contabeis.com.br/noticias/80949/reforma-tributaria-veja-o-que-muda-na-rotina-dos-escritorios-contabeis-em-2027/",
-      "publishedAt": "2026-11-21T14:59:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-24T09:30:30.742763+00:00",
-      "score": 28,
-      "impactTags": [
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 46,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Reforma Tributária: veja o que muda na rotina dos escritórios contábeis em 2027' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Reforma Tributária: veja o que muda na rotina dos escritórios contábeis em 2027' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Reforma Tributária: veja o que muda na rotina dos escritórios contábeis em 2027'."
-      }
-    },
-    {
-      "id": "487f7019a3568846",
-      "title": "Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas",
-      "url": "https://www.reformatributaria.com/governo/flexibilizacoes-da-reforma-sao-bem-vistas-por-especialistas-mas-ainda-ha-ressalvas",
-      "source": "Portal Reforma Tributária",
-      "category": "reforma",
-      "summary": "Por Gabriel Benevides, de Brasília As flexibilizações da reforma tributária anunciadas em 11 de novembro pela Receita Federal foram bem-recebidas por […] O post Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas apareceu primeiro em Portal Reforma Tributária .",
-      "publishedAt": "2026-11-20T19:31:43+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 17,
-      "impactTags": [
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 35,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas'."
-      }
-    },
-    {
-      "id": "d6b618974d9ba12d",
-      "title": "Fórum Mineiro de Reforma Tributária reúne especialistas renomados - Portal Arcos",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR2xGRWJJLVdnNWlLNjFpelBqUHE0Q3ExNjY1SWd1N0hvTGxHWmNXZDdFYUpNaXJYQUxQOURLY3JNMGVoZGJyWnBSRVI5NWhoT3lQTzRGTlB5U21iREVNWHRTUngxTEVTMUV5ZTdUdmplaW14S2s4eVRrR0VOczNlTTVEdUxaNldfTVRPYkxUT2VoZVJTU2E5TUlldldHdkZDVUZXRDFneGtmRG1rMGxj?oc=5",
-      "source": "Google News — Municípios MG fiscal",
-      "category": "reforma",
-      "summary": "Fórum Mineiro de Reforma Tributária reúne especialistas renomados Portal Arcos",
-      "publishedAt": "2026-11-20T14:15:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-24T09:30:30.742763+00:00",
-      "score": 12,
-      "impactTags": [
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 30,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Fórum Mineiro de Reforma Tributária reúne especialistas renomados - Portal Arcos' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Fórum Mineiro de Reforma Tributária reúne especialistas renomados - Portal Arcos' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Fórum Mineiro de Reforma Tributária reúne especialistas renomados - Portal Arcos'."
-      }
-    },
-    {
-      "id": "9693469067262751",
-      "title": "Reforma Tributária: o consumidor também precisa entrar na conversa",
-      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-o-consumidor-tambem-precisa-entrar-nessa-conversa",
-      "source": "Portal Reforma Tributária",
-      "category": "reforma",
-      "summary": "Por Lucas Gonçalves Quando falamos em Reforma Tributária, é comum pensarmos nos sujeitos principais como empresas, contadores, sistemas, obrigações fiscais e […] O post Reforma Tributária: o consumidor também precisa entrar na conversa apareceu primeiro em Portal Reforma Tributária .",
-      "publishedAt": "2026-11-20T11:00:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 12,
-      "impactTags": [
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 30,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Reforma Tributária: o consumidor também precisa entrar na conversa' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Reforma Tributária: o consumidor também precisa entrar na conversa' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Reforma Tributária: o consumidor também precisa entrar na conversa'."
-      }
-    },
-    {
-      "id": "28eb79a2b41965dd",
-      "title": "Reforma Tributária 2027: o custo de uma área tributária que não está pronta",
-      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-2027-o-custo-de-uma-area-tributaria-que-nao-esta-pronta",
-      "source": "Portal Reforma Tributária",
-      "category": "reforma",
-      "summary": "Por Letícia Nery O RISCO QUE NÃO APARECE NO BALANÇO A reforma tributária do consumo definitivamente não é um tema […] O post Reforma Tributária 2027: o custo de uma área tributária que não está pronta apareceu primeiro em Portal Reforma Tributária .",
-      "publishedAt": "2026-11-20T11:00:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 12,
-      "impactTags": [
-        "risco",
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Risco fiscal",
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 45,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Reforma Tributária 2027: o custo de uma área tributária que não está pronta' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Reforma Tributária 2027: o custo de uma área tributária que não está pronta' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Reforma Tributária 2027: o custo de uma área tributária que não está pronta'."
-      }
-    },
-    {
-      "id": "ccfd6c48430fb5d8",
-      "title": "Locação de Imóveis: a nota fiscal antecipou o tributo?",
-      "url": "https://www.reformatributaria.com/opiniao/locacao-de-imoveis-a-nota-fiscal-antecipou-o-tributo",
-      "source": "Portal Reforma Tributária",
-      "category": "reforma",
-      "summary": "Por Fernanda Lains e Matheus Bueno Direto ao Ponto: A Reforma Tributária trouxe uma regra específica para as operações de […] O post Locação de Imóveis: a nota fiscal antecipou o tributo? apareceu primeiro em Portal Reforma Tributária .",
-      "publishedAt": "2026-11-20T11:00:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 22,
-      "impactTags": [
-        "obrigacao",
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Obrigação acessória",
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 45,
-      "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Locação de Imóveis: a nota fiscal antecipou o tributo?' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Locação de Imóveis: a nota fiscal antecipou o tributo?' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Locação de Imóveis: a nota fiscal antecipou o tributo?'."
-      }
-    },
-    {
-      "id": "920ea926ea9db797",
-      "title": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs",
-      "source": "Receita Federal",
-      "category": "reforma",
-      "summary": "Publicação monitorada em Receita Federal: Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 11,
-      "impactTags": [
-        "reforma",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Reforma Tributária",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 29,
-      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
-      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
-      "whyItMatters": "antecipa adaptação à Reforma Tributária",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS'."
-      },
-      "trechos": [
-        "Empresas de todo o Brasil poderão acessar o ambiente Piloto e conhecer as funcionalidades desenvolvidas para a Contribuição sobre Bens e Serviços (CBS).",
-        "A Receita Federal ampliará o acesso ao Ambiente de Produção Restrita – Piloto da CBS, permitindo que empresas de todo o Brasil possam utilizar os serviços disponibilizados para testes, mesmo antes de sua disponibilização no ambiente de produção (neste momento na chamada versão Beta), e familiarização com as soluções tecnológicas da Reforma Tributária do Consumo.",
-        "Para utilizar os serviços do Portal Piloto da CBS, a pessoa jurídica deverá outorgar procuração digital a seus representantes, concedendo autorização de acesso ao serviço:",
-        "Assim, a empresa deverá verificar quais funcionalidades pretende utilizar e conceder aos seus representantes as autorizações correspondentes.",
-        "A utilização do ambiente deverá observar as orientações e os limites técnicos e operacionais estabelecidos pela Receita Federal, com o objetivo de preservar o desempenho, a estabilidade e a disponibilidade dos serviços para todos os participantes.",
-        "Embora ambos os ambientes sejam destinados à experimentação e à preparação dos contribuintes, existem diferenças importantes entre eles. O Ambiente de Produção Restrita – Piloto, inicialmente disponibilizado a um grupo de aproximadamente 500 empresas, a partir de julho de 2025, contém funcionalidades ainda não disponíveis no Ambiente de Produção Beta, como a Declaração de Regimes Específicos (DeRE)."
-      ],
-      "trechosParciais": true
-    },
-    {
-      "id": "7420af9ec52cbd78",
-      "title": "Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 7",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331353%2C%22paginaSelecionada%22%3A7%2C%22textoPesquisa%22%3A%22ICMS%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331353,
-        "pagina": 7
-      },
-      "category": "icms",
-      "summary": "onados Fiscais V AF e fixam os indices do V AF dos municipios, em carater definitivo, na parcela do ICMS que lhes pertence para os exercicios de 2024 e 2025 A SECRETARIA DE ESTADO DE FAZENDA DE MINAS GERA",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 9,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 9,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 7' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 7' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 7'."
-      }
-    },
-    {
-      "id": "4bda266286a2e438",
-      "title": "Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 14",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331353%2C%22paginaSelecionada%22%3A14%2C%22textoPesquisa%22%3A%22ICMS%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331353,
-        "pagina": 14
-      },
-      "category": "icms",
-      "summary": "iscal e a verificacao do cumprimento das obrigacoes principais e acessorias, relativas ao debito do ICMS, levantados atraves cruzamento eletronico cartao debito/credito Requisitamos atraves deste, para ap",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 6,
-      "impactTags": [
-        "caixa",
-        "risco",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Impacto no caixa",
-        "Risco fiscal",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 43,
-      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
-      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
-      "whyItMatters": "pode alterar fluxo de caixa e precificação",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 14' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 14' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de ICMS no Diário do Executivo — 20/11/2026, p. 14'."
-      }
-    },
-    {
-      "id": "2e304be10a7cb5d8",
-      "title": "Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 13",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331353%2C%22paginaSelecionada%22%3A13%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331353,
-        "pagina": 13
-      },
-      "category": "legislacao",
-      "summary": "do Processo Administrativo n 1190 01 0003990/2022-62 (ID 116282608), pela decadencia do credito nao tributario, referente ao ex-servidor MASP 097 910-4, conforme Despacho AGE n 1369 (ID 153565123) 19 2282747 -",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 5,
-      "impactTags": [
-        "caixa",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Impacto no caixa",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 27,
-      "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
-      "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
-      "whyItMatters": "pode alterar fluxo de caixa e precificação",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 13' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 13' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 13'."
-      }
-    },
-    {
-      "id": "5b63b0dd0ac9ccbb",
-      "title": "Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 65",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331353%2C%22paginaSelecionada%22%3A65%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331353,
-        "pagina": 65
-      },
-      "category": "legislacao",
-      "summary": "ara atualizacao dos produtos; alteracao da Clausula Sexta para os ajustes necessarios no tratamento tributario e alteracao da Secao III Subsecao III das disposicoes finais e inclusao de novas clausulas nas disp",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 5,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 5,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 65' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 65' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário do Executivo — 20/11/2026, p. 65'."
-      }
-    },
-    {
-      "id": "0d17133aa141ff61",
-      "title": "Ocorrência de tributário no Diário de Terceiros — 20/11/2026, p. 2",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331355%2C%22paginaSelecionada%22%3A2%2C%22textoPesquisa%22%3A%22tribut%C3%A1rio%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331355,
-        "pagina": 2
-      },
-      "category": "legislacao",
-      "summary": "t 5 - O recebimento de qualquer contribuicao devida nao quita debitos anteriores (art 158 do Codigo Tributario Nacional) Art 6 - Fixar, com base na Lei 12 514/2011, os limites para cobranca das multas por descu",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 5,
-      "impactTags": [
-        "risco",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Risco fiscal",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 25,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
-      "whyItMatters": "reduz exposição fiscal e contencioso",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de tributário no Diário de Terceiros — 20/11/2026, p. 2' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de tributário no Diário de Terceiros — 20/11/2026, p. 2' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de tributário no Diário de Terceiros — 20/11/2026, p. 2'."
-      }
-    },
-    {
-      "id": "5eb9f0b02069807a",
-      "title": "Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 35",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331353%2C%22paginaSelecionada%22%3A35%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331353,
-        "pagina": 35
-      },
-      "category": "legislacao",
-      "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 5,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 5,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 35' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 35' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 35'."
-      }
-    },
-    {
-      "id": "4f37229bf69ad342",
-      "title": "Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 36",
-      "url": "https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=%7B%22dataPublicacaoSelecionada%22%3A%222026-11-20T00%3A00%3A00%22%2C%22idCadernoEdicaoSelecionado%22%3A331353%2C%22paginaSelecionada%22%3A36%2C%22textoPesquisa%22%3A%22fiscal%22%7D",
-      "source": "Diário Oficial de Minas Gerais",
-      "sourceRecord": {
-        "idJornal": 331353,
-        "pagina": 36
-      },
-      "category": "legislacao",
-      "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS ITEM N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-11-25T07:04:47.057305+00:00",
-      "score": 10,
-      "impactTags": [
-        "obrigacao",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Obrigação acessória",
-        "Oportunidade consultiva"
-      ],
-      "priority": "baixa",
-      "opportunityScore": 20,
-      "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 36' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 36' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Ocorrência de fiscal no Diário do Executivo — 20/11/2026, p. 36'."
-      }
     }
   ],
   "sourcesOk": 14,
@@ -9252,7 +9240,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 22,
+      "items": 20,
       "detailFailureCount": 0,
       "detailFailures": []
     },
@@ -9272,7 +9260,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 28,
+      "items": 27,
       "detailFailureCount": 0,
       "detailFailures": []
     },
@@ -9430,7 +9418,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 22,
+      "items": 20,
       "detailFailureCount": 0,
       "detailFailures": []
     },
@@ -9450,7 +9438,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 28,
+      "items": 27,
       "detailFailureCount": 0,
       "detailFailures": []
     },
