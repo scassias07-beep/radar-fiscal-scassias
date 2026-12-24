@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-24T18:56:30.372310+00:00",
+  "updatedAt": "2026-12-24T23:37:25.287728+00:00",
   "items": [
+    {
+      "id": "fd0b245a58527746",
+      "title": "O IVA dual não pode virar conta de somar no restaurante",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
+      "source": "JOTA",
+      "category": "reforma",
+      "summary": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
+      "publishedAt": "2026-12-24T22:17:00+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 24,
+      "impactTags": [
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 42,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'O IVA dual não pode virar conta de somar no restaurante' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'O IVA dual não pode virar conta de somar no restaurante' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'O IVA dual não pode virar conta de somar no restaurante'."
+      }
+    },
     {
       "id": "7df2acb66f9c62e4",
       "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS detalham adiamento para março de 2027; veja o que muda para empresas de transportes - Diário do Transporte",
@@ -10,7 +40,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS detalham adiamento para março de 2027; veja o que muda para empresas de transportes Diário do Transporte",
       "publishedAt": "2026-12-24T17:15:16+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -40,7 +70,7 @@
       "summary": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
       "publishedAt": "2026-12-24T16:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 10,
       "impactTags": [
         "risco",
@@ -72,7 +102,7 @@
       "summary": "Motta indica que a Câmara retomará em 2027 a discussão dos limites do Simples. Veja o que prevê o parecer e quais valores considerar no planejamento de janeiro. Leia mais em https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
       "publishedAt": "2026-12-24T15:30:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 16,
       "impactTags": [
         "oportunidade"
@@ -100,7 +130,7 @@
       "summary": "Cestas, cartões-presente e pagamentos em dinheiro têm tratamentos diferentes. Entenda quando o benefício pode gerar INSS , FGTS e Imposto de Renda . Leia mais em https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
       "publishedAt": "2026-12-24T14:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 33,
       "impactTags": [],
       "impactLabels": [],
@@ -116,6 +146,38 @@
       }
     },
     {
+      "id": "20ec50338a8abd92",
+      "title": "Reforma Tributária: Receita Federal e CGIBS esclarecem regras após adiamento da cobrança dos novos tributos - CidadeVerde.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQXzZsOHJjQmdmUlFlS1l5ZDh0S0RHNXVSMG5KbUpNTTJpWDloOGdlb3JyRTI0cVpPQzRQWkpET05BODZrRER3b0hPcDJYV1daekVYTThBTk5ucmhJeV9fS3pyMlpyZk81Q3B6Y3pSRWlxV1lkYjc1V2tQQ1I4cmw1VURlemdyeVQ3R1VCQTlmaUtabG5PeURqN01nUGhWMEZxOTl0b3NKOXZTUm9xN2lTMWlJckhUM2FjbE5nMlRzcnVEdEZlU3Awdml0cUh0TWlGYUZGX0tHMV9mcVNBWERWOE5meGhuQQ?oc=5",
+      "source": "Google News — Comitê Gestor IBS",
+      "category": "reforma",
+      "summary": "Reforma Tributária: Receita Federal e CGIBS esclarecem regras após adiamento da cobrança dos novos tributos CidadeVerde.com",
+      "publishedAt": "2026-12-24T13:50:00+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 28,
+      "impactTags": [
+        "risco",
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Risco fiscal",
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "alta",
+      "opportunityScore": 61,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Reforma Tributária: Receita Federal e CGIBS esclarecem regras após adiamento da cobrança dos novos tributos - CidadeVerde.com' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Reforma Tributária: Receita Federal e CGIBS esclarecem regras após adiamento da cobrança dos novos tributos - CidadeVerde.com' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Reforma Tributária: Receita Federal e CGIBS esclarecem regras após adiamento da cobrança dos novos tributos - CidadeVerde.com'."
+      }
+    },
+    {
       "id": "eda33895e5a32565",
       "title": "Contabilidade em 2027: desafios e oportunidades",
       "url": "https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades",
@@ -124,7 +186,7 @@
       "summary": "Marcelo Voigt aborda planejamento, inovação e mudanças para empresas contábeis Leia mais em https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
       "publishedAt": "2026-12-24T13:30:12+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 10,
       "impactTags": [
         "oportunidade"
@@ -152,7 +214,7 @@
       "summary": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento Valor Econômico",
       "publishedAt": "2026-12-24T13:04:13+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "reforma",
@@ -182,7 +244,7 @@
       "summary": "13º salário, férias , FGTS e reajustes coletivos estão entre as obrigações que contadores e profissionais de Departamento Pessoal devem acompanhar no encerramento do ano. Leia mais em https://www.contabeis.com.br/noticias/81323/fim-de-ano-exige-atencao-das-empresas-a-direitos-trabalhistas-e-prazos/",
       "publishedAt": "2026-12-24T13:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [
         "oportunidade"
@@ -210,7 +272,7 @@
       "summary": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027 Santa Portal",
       "publishedAt": "2026-12-24T12:06:09+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -240,7 +302,7 @@
       "summary": "Receita Federal e CGIBS confirmam adiamento da reforma tributária para março de 2027 O Estado CE",
       "publishedAt": "2026-12-24T11:45:18+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -270,7 +332,7 @@
       "summary": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
       "publishedAt": "2026-12-24T11:15:38+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 30,
       "impactTags": [
         "risco",
@@ -304,7 +366,7 @@
       "summary": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS Governo Federal",
       "publishedAt": "2026-12-24T10:30:20+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -334,7 +396,7 @@
       "summary": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
       "publishedAt": "2026-12-24T09:46:42+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 32,
       "impactTags": [
         "risco",
@@ -364,7 +426,7 @@
       "summary": "Não parece haver interesse em alterações mais estruturantes, deixando todos nós à espera de um milagre ou, como é mais provável, do próximo 'pacote”'",
       "publishedAt": "2026-12-24T09:34:20+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 11,
       "impactTags": [
         "reforma",
@@ -394,7 +456,7 @@
       "summary": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027 Folha de S.Paulo",
       "publishedAt": "2026-12-24T02:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -424,7 +486,7 @@
       "summary": "Publicação monitorada em Receita Federal: COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [
         "reforma",
@@ -464,7 +526,7 @@
       "summary": "PORTARIA GM/MPO Nº 593, DE 23 DE DEZEMBRO DE 2026 Abre aos Orçamentos Fiscal e da Seguridade Social da ... no art. 53, § 2º, da Lei nº 15.321, de 31 de dezembro de 2025, resolve: Art. 1º Abrir aos Orçamentos Fiscal ... 0032 21EP 0002 Retribuição no Exterior - Exterior 04 122 150.000 F 1-PES 1 90 0 1000 150.000 TOTAL - FISCAL ... Desenvolvimento Agrário e Agr",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [],
       "impactLabels": [],
@@ -488,7 +550,7 @@
       "summary": "Lei nº 12.618, de 2012 - No Estado do Rio de Janeiro 28 846 97.276 F 1-PES 1 90 0 1000 97.276 TOTAL - FISCAL ... - Lei nº 12.618, de 2012 - No Estado de São Paulo 28 846 50.990 F 1-PES 1 90 0 1000 50.990 TOTAL - FISCAL ... 12.618, de 2012 - No Estado do Rio Grande do Sul 28 846 100.036 F 1-PES 1 90 0 1000 100.036 TOTAL - FISCAL ... - Lei nº 12.618, de 2012 -",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -512,7 +574,7 @@
       "summary": "devedor, os procedimentos relativos às dívidas dos Estados que se desligarem do Regime de Recuperação Fiscal ... devedor, os procedimentos relativos às dívidas dos Estados que se desligarem do Regime de Recuperação Fiscal ... conveniência e oportunidade do Poder Executivo federal em aceitar o ativo, a Subsecretaria de Gestão Fiscal ... Poder Executivo federa",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [],
       "impactLabels": [],
@@ -536,7 +598,7 @@
       "summary": "A AUDITORA- FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe confere o art. 22 da InstruçãoATO DECLARATÓRIO EXECUTIVO ALF/MNS Nº 126, DE 23 DE DEZEMBRO DE 2026 Certifica como Operador Econômico Autorizado a pessoa jurídica que especifica. A AUDITORA-FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe confere ... Edição 242 ",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [],
       "impactLabels": [],
@@ -560,7 +622,7 @@
       "summary": "A AUDITORA- FISCAL DA RECEITA FEDERAL DO BRASIL signatária, no uso das atribuições que lhe conferem aATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.887, DE 23 DE DEZEMBRO DE 2026 Concede coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) à pessoa jurídica que menciona. A AUDITORA-FISCAL DA... Edição 242 ",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [],
       "impactLabels": [],
@@ -584,7 +646,7 @@
       "summary": "Banco Central do Brasil na apresentação de pedido para dispensa de critério para constituição do ativo fiscal ... VIII - resultado contábil: lucro ou prejuízo apurado para um período, antes do cômputo dos efeitos dos tributos ... sobre o lucro; IX - tributo corrente: valor do tributo devido ou recuperável no período em referência ... ; e X - crédito fiscal :",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "caixa",
@@ -614,7 +676,7 @@
       "summary": "A AUDITORA- FISCAL DA RECEITA FEDERAL DO BRASIL signatária, no uso das atribuições que lhe conferem aATO DECLARATÓRIO EXECUTIVO EQBEN/DELEBEN/SRRF08ª/RFB Nº 1.890, DE 23 DE DEZEMBRO DE 2026 Concede coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) à pessoa jurídica que menciona. A AUDITORA-FISCAL DA... Edição 242 ",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [],
       "impactLabels": [],
@@ -638,7 +700,7 @@
       "summary": "O AUDITOR FISCAL DA RECEITA FEDERAL DO BRASIL signatário, no uso das atribuições que lhe conferem a alíneaATO DECLARATÓRIO EXECUTIVO DRF/SOR nº 1.878, DE 23 DE DEZEMBRO DE 2026 Concede habilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI) à pessoa jurídica que menciona. O AUDITOR FISCAL DA RECEITA FEDER... Edição 242 ·",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [],
       "impactLabels": [],
@@ -662,7 +724,7 @@
       "summary": "O AUDITOR- FISCAL DA RECEITA FEDERAL DO BRASIL signatário, no uso das atribuições que lhe conferem a alíneaAto Declaratório Executivo EQBEN/DELEBEN/SRRF08ª/RFB nº 1.879, de 23 de dezembro de 2026 Cancela, a pedido, coabilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi) à pessoa jurídica que menciona. O A... Edição 242 ",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [],
       "impactLabels": [],
@@ -686,7 +748,7 @@
       "summary": "Considerando que matriz e filais formam um único ente legal e patrimonial e a consolidação do recolhimento de tributos ... produção assistencial apurada em CNES ligado ao CNPJ da filial deverá ser aproveitável para compensação de tributos especializados em saúde no âmbito do componente c... Edição 242 · p. 179",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [],
       "impactLabels": [],
@@ -710,7 +772,7 @@
       "summary": "- Lei nº 12.618, de 2012 - Em Brasília - DF 28 846 2.410.290 F 1-PES 1 90 0 1000 2.410.290 TOTAL - FISCAL ... Apreciação e Julgamento de Causas - Nacional 02 061 2.410.290 F 3-ODC 2 90 0 1000 2.410.290 TOTAL - FISCAL DE JUSTIÇA, no uso das atribuições que lhe confere o inciso XXXI do art... Edição 242 · p. 474",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [
         "risco",
@@ -743,11 +805,11 @@
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -767,11 +829,11 @@
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 18,
+      "score": 10,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 18,
+      "opportunityScore": 10,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -791,11 +853,11 @@
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 13,
+      "score": 5,
       "impactTags": [],
       "impactLabels": [],
       "priority": "baixa",
-      "opportunityScore": 13,
+      "opportunityScore": 5,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -815,7 +877,7 @@
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 23,
+      "score": 9,
       "impactTags": [
         "oportunidade"
       ],
@@ -823,7 +885,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "baixa",
-      "opportunityScore": 28,
+      "opportunityScore": 14,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
       "whyItMatters": "gera pauta consultiva para orientar clientes",
@@ -948,7 +1010,7 @@
       "summary": "DE 23 DE DEZEMBRO DE 2026 Divulga precos medios ponderados a consumidor final PMPF para calculo do ICMS devido por substituicao tributaria nas operacoes com bebidas alcoolicas que especifica O SUPERINTEN",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -976,7 +1038,7 @@
       "summary": "23 DE DEZEMBRO DE 2026 Divulga os precos medios ponderados a consumidor final PMPF para calculo do ICMS devido por substituicao tributaria nas operacoes com refrigerantes e bebidas hidroeletroliticas ou",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -1004,7 +1066,7 @@
       "summary": "23 DE DEZEMBRO DE 2026 Divulga os precos medios ponderados a consumidor final PMPF para calculo do ICMS devido por substituicao tributaria nas operacoes com agua mineral ou potavel O SUPERINTENDENTE DE A",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -1032,7 +1094,7 @@
       "summary": "23 DE DEZEMBRO DE 2026 Divulga os precos medios ponderados a consumidor final PMPF para calculo do ICMS devido por substituicao tributaria nas operacoes com cervejas e chopes O SUPERINTENDENTE DE ARRECAD",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -1060,7 +1122,7 @@
       "summary": "5 de junho de 2026, que divulga os precos medios ponderados a consumidor final PMPF para calculo do ICMS devido por substituicao tributaria nas operacoes com cosmeticos, perfumaria, artigos de higiene pes",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -1088,7 +1150,7 @@
       "summary": "acompanha- mento, analise, apuracao e aprimoramento do Valor Adicionado Fiscal (VAF) e do criterio ICMS Educacao do Municipio de Veredinha/MG, a sessao publica sera dia 30/12/2026 a partir das 08h00min,",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [],
       "impactLabels": [],
@@ -1116,7 +1178,7 @@
       "summary": "remuneradas ou ocupem cargo ou emprego publico na Administracao Publica; XIII prova de regularidade fiscal, previdenciaria e trabalhista, mediante apresentacao dos seguintes documentos: a) Certidao Conjunta",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1144,7 +1206,7 @@
       "summary": "tadual de Incentivo a Cultura no exercicio pela Cefic 2) Numero de projetos aprovados via incentivo fiscal a Cultura na Leic conforme publicacoes de atos da Cefic 3) Publicacao de ato da Cefic com a relacao",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1172,7 +1234,7 @@
       "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1200,7 +1262,7 @@
       "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS ITEM N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1234,7 +1296,7 @@
       "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS Item N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1268,7 +1330,7 @@
       "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1296,7 +1358,7 @@
       "summary": "eses apos a publicacao da resolucao A comprovacao do cumprimento da meta se dara pelo envio da Nota fiscal de aquisicao do(s) veiculo(s), preenchimento de relatorio e envio de fotos do veiculo plotado, fren",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1330,7 +1392,7 @@
       "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1358,7 +1420,7 @@
       "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS ITEM N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1392,7 +1454,7 @@
       "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1420,7 +1482,7 @@
       "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS ITEM N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1454,7 +1516,7 @@
       "summary": "saude; estabelece os criterios de rateio dos recursos de transferencias para a saude e as normas de fiscalizacao, avaliacao e controle das despesas com saude nas 3 (tres) esferas de governo; revoga disposit",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1482,7 +1544,7 @@
       "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS ITEM N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1516,7 +1578,7 @@
       "summary": "ssados, para o servico em saude relacionado a indicacao em questao) ITENS ADQUIRIDOS ITEM N da Nota Fiscal Valor utilizado com recursos desta Resolucao Valor utilizado com recursos do Beneficiario CNES do e",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "jornal-mg-api:dataPublicacao",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -1546,7 +1608,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1575,7 +1637,7 @@
       "summary": "- Nacional (Crédito Extraordinário) 28 846 3.023.168.294 F 3-ODC 1 90 0 1000 3.023.168.294 TOTAL - FISCAL ... 1 90 6 1001 177.409.361 S 3-ODC 1 90 6 1035 1.506.121.423 S 3-ODC 1 90 6 3000 1.339.637.510 TOTAL - FISCAL HO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/... Edição 242-B · p. 1",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [
         "caixa",
@@ -1605,7 +1667,7 @@
       "summary": "risco, sua viabilidade, seus custos e benefícios esperados, os impactos sobre os usuários e a exposição fiscal ece diretrizes para a avaliação da segurabilidade dos riscos e da disponibilidade de seguros na estruturação de projetos de concessão comum de infraestrutura aeroportuária, hidroviária e portuária federal e de arrendamento de instalaç... Edição 242-",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [
         "risco",
@@ -1635,7 +1697,7 @@
       "summary": "com Conselhos e Comitês 1.070.977 Materiais e Produtos 2.470.901 Serviços de Terceiros 154.651.169 Tributos ... Tesouro Nacional 6.655.844.303 Serviços de Terceiros 3.831.702.152 Recursos de Fundos 29.098.166.023 Tributos ... Receitas De Capital 1.148.226.010 Serviços de Terceiros 1.501.503 Receitas Correntes 3.226.166.767 Tributos ... Receitas Correntes 4.9",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [],
       "impactLabels": [],
@@ -1659,7 +1721,7 @@
       "summary": "Esta Portaria Conjunta dispõe sobre as transferências obrigatórias de recursos oriundos dos Orçamentos Fiscal ... referentes à movimentação financeira dos instrumentos, serão públicas, exceto nas hipóteses legais de sigilo fiscal izadas por meio da celebração de termos de compromisso. A M... Edição 242-A · p. 19",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 19,
       "impactTags": [],
       "impactLabels": [],
@@ -1675,6 +1737,78 @@
       }
     },
     {
+      "id": "89e479f995986d8b",
+      "title": "RESOLUÇÃO CONAMA Nº 522, DE 22 DE DEZEMBRO DE 2026",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-conama-n-522-de-22-de-dezembro-de-2026-752659679",
+      "source": "Diário Oficial da União — busca fiscal",
+      "category": "legislacao",
+      "summary": "comercializados nos respectivos territórios, para fins de fiscalização, resguardado o devido sigilo fiscal ... comercializados nos respectivos territórios, para fins de fiscalização, resguardado o devido sigilo fiscal ... comercializados nos respectivos territórios, para fins de fiscalização, resguardado o devido sigilo fiscal Edição 242-C · p. 20",
+      "publishedAt": "2026-12-24T00:00:00+00:00",
+      "publicationDateEvidence": "dou:pubDate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 13,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 13,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'RESOLUÇÃO CONAMA Nº 522, DE 22 DE DEZEMBRO DE 2026' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'RESOLUÇÃO CONAMA Nº 522, DE 22 DE DEZEMBRO DE 2026' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'RESOLUÇÃO CONAMA Nº 522, DE 22 DE DEZEMBRO DE 2026'."
+      }
+    },
+    {
+      "id": "9449e0d7f743059b",
+      "title": "PORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-cotec-n-350-de-23-de-dezembro-de-2026-752659282",
+      "source": "Diário Oficial da União — busca fiscal",
+      "category": "legislacao",
+      "summary": ". § 8º O acesso aos dados cadastrais pelas administrações tributárias , estaduais, distrital e municipaisPORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026 Altera a Portaria Cotec nº 54, de 8 de junho de 2017, que dispõe sobre as formas e critérios de segurança da informação para o acesso a dados da Secretaria da Receita Federal do Brasil (RFB) ... Edição 242-",
+      "publishedAt": "2026-12-24T00:00:00+00:00",
+      "publicationDateEvidence": "dou:pubDate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 24,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 24,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'PORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'PORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'PORTARIA COTEC Nº 350, DE 23 DE DEZEMBRO DE 2026'."
+      }
+    },
+    {
+      "id": "38742fb462846181",
+      "title": "PORTARIA GABSEC/SENAPPEN/MSP Nº 614, DE 22 DE DEZEMBRO DE 2026",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-gabsec/senappen/msp-n-614-de-22-de-dezembro-de-2026-752659254",
+      "source": "Diário Oficial da União — busca fiscal",
+      "category": "legislacao",
+      "summary": "suplementares disciplinados por esta Portaria deverao ser aplicados exclusivamente no eixo I - construcao, reforma ... Art. 6º A totalidade dos recursos previstos nesta Portaria destina-se ao eixo I - construcao, reforma ... suplementares destinam-se exclusivamente ao financiamento de acoes inseridas no eixo de construcao, reforma ... ANEXO I DISTRIBUICAO DO",
+      "publishedAt": "2026-12-24T00:00:00+00:00",
+      "publicationDateEvidence": "dou:pubDate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 8,
+      "impactTags": [],
+      "impactLabels": [],
+      "priority": "baixa",
+      "opportunityScore": 8,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
+      "whyItMatters": "gera pauta consultiva para orientar clientes",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'PORTARIA GABSEC/SENAPPEN/MSP Nº 614, DE 22 DE DEZEMBRO DE 2026' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'PORTARIA GABSEC/SENAPPEN/MSP Nº 614, DE 22 DE DEZEMBRO DE 2026' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'PORTARIA GABSEC/SENAPPEN/MSP Nº 614, DE 22 DE DEZEMBRO DE 2026'."
+      }
+    },
+    {
       "id": "947d1abe80cd818d",
       "title": "PORTARIA PGR/MPU Nº 159, DE 23 DE DEZEMBRO DE 2026",
       "url": "https://www.in.gov.br/web/dou/-/portaria-pgr/mpu-n-159-de-23-de-dezembro-de-2026-752652679",
@@ -1683,7 +1817,7 @@
       "summary": "2026, os recursos do FMPU podem ser empregados nas seguintes atividades: I - construção, ampliação, reforma io de 1993, e considerando o disposto na Portaria PGR/MPU nº 132, de 19 de novembro de 2026, resolve: Art. 1º A programação anual de dispêndio do Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União (FMPU... Edição 242 ",
       "publishedAt": "2026-12-24T00:00:00+00:00",
       "publicationDateEvidence": "dou:pubDate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 8,
       "impactTags": [],
       "impactLabels": [],
@@ -1699,6 +1833,66 @@
       }
     },
     {
+      "id": "172424fb0ce1e328",
+      "title": "Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUtyTTI1VTN0VXNJQ1lMZUxYbDRWWDE2UFBlNjV4ZmlUXzQwdGQya3F2OEpYZGpNX1BKMV9fZW54ZjdGU2VqdlBqVmU5UFBCTWxCRy1zZTg5UUFoX2YycENFVHlwWVEtQVJsVjlidkxES0t4NGF1TU13WkZ5UFkyZllhaUJNajR3MzdkclVQbVpZeHpHVmFCcmxEYjA5REhVN2lSdG1SM0ZRbFZYYVMwZWdva25OQUQ1?oc=5",
+      "source": "Google News — Comitê Gestor IBS",
+      "category": "reforma",
+      "summary": "Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária UOL Economia",
+      "publishedAt": "2026-12-23T22:32:43+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 18,
+      "impactTags": [
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 36,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária - UOL Economia' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária - UOL Economia' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária - UOL Economia'."
+      }
+    },
+    {
+      "id": "0f8bdb917e5d107c",
+      "title": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária - Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSTVEUWQ2NkJwVDZpaWIwNjNSWVR5VEZabktzdFNmVnpGYWtXWnJMSlIwdDVnRlBSaFdXZW5MeHJFMk13ZS1Zay05RHdQdkVxQ2NIbVpZbWwtTF9PUl90NXZIM2JSQTlfbS1leTNnaVRZM2dWTTVYaFdMZmZwaWgwSDJlZTdUR1VzUXE5QllRa2xrMU9DNGlyRnoyemM1bkhKc2VRLTNFN1Z0Z1Q3YU8xdF81TGxKdF8tWDg1bFNJYlBXWlRpZW1wQ3o2TnRWR1FwR05r0gHiAUFVX3lxTE9MS3puSDZJNF9TVm92V1dZN0JWYlBWd0tRS3d3U2hIYTh4X09iN0J0M3dVOElxTE9FQW1FVzJrVExid19kNmlPSlRDdnF2QVJWZmxldjh2TTB0N1c2MFJiOVQ5NU8tbDN5TmVzWEtONlhUOEtYc1NGYzFZTHJkZFJRVEVpWEZWNUZkVzY1V2JGelJFOExsRG9iUjNGUXZuZG5tLXI0Z3pSX3U3T29PZnhuRkh4MnZYNFc2cUFtaFFMYnVBYmZvdC1uY0Q4RUdUVHhSMkg0S3JoeTRLWUNxNTNnRVE?oc=5",
+      "source": "Google News — Comitê Gestor IBS",
+      "category": "reforma",
+      "summary": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária Valor Econômico",
+      "publishedAt": "2026-12-23T22:03:01+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 18,
+      "impactTags": [
+        "reforma",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Reforma Tributária",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 36,
+      "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
+      "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
+      "whyItMatters": "antecipa adaptação à Reforma Tributária",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária - Valor Econômico' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária - Valor Econômico' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária - Valor Econômico'."
+      }
+    },
+    {
       "id": "f682d93965cfea98",
       "title": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
       "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
@@ -1707,7 +1901,7 @@
       "summary": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
       "publishedAt": "2026-12-23T21:39:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "reforma",
@@ -1738,7 +1932,7 @@
       "publishedAt": "2026-12-23T21:33:10+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 18,
+      "score": 12,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -1747,8 +1941,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 36,
+      "priority": "baixa",
+      "opportunityScore": 30,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -1767,7 +1961,7 @@
       "summary": "Reforma Tributária: apesar do adiamento para março, notas fiscais terão alíquotas de novos tributos a partir de janeiro O GLOBO",
       "publishedAt": "2026-12-23T21:28:05+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "reforma",
@@ -1797,7 +1991,7 @@
       "summary": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária Comitê Gestor do IBS",
       "publishedAt": "2026-12-23T21:10:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -1827,7 +2021,7 @@
       "summary": "PRD questiona no STF regras para fiscalização do IBS Tribuna do Paraná",
       "publishedAt": "2026-12-23T21:07:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 11,
       "impactTags": [
         "risco",
@@ -1861,7 +2055,7 @@
       "summary": "Ação contesta pontos da emenda do ajuste fiscal do governo",
       "publishedAt": "2026-12-23T15:12:50+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 17,
       "impactTags": [
         "risco",
@@ -1893,7 +2087,7 @@
       "summary": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
       "publishedAt": "2026-12-23T14:30:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -1923,7 +2117,7 @@
       "summary": "A homologação de Toffoli vale por decisão monocrática precária; só uma emenda constitucional dá segurança à transição",
       "publishedAt": "2026-12-23T14:23:48+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 12,
       "impactTags": [
         "reforma",
@@ -1953,7 +2147,7 @@
       "summary": "Saiba quais verbas rescisórias são devidas no fim do ano, como ficam o 13º salário, as férias , o FGTS e o aviso prévio . Leia mais em https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/",
       "publishedAt": "2026-12-23T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -1977,7 +2171,7 @@
       "summary": "Entenda como funciona a reanálise de benefício do INSS negado, em quais situações pode ser solicitada e o que observar para buscar nova avaliação. Leia mais em https://www.contabeis.com.br/noticias/81295/inss-negou-o-beneficio-agora-existe-uma-nova-chance-de-reanalise/",
       "publishedAt": "2026-12-23T13:30:13+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2001,7 +2195,7 @@
       "summary": "Confira 6 pontos para organizar as finanças, revisar tributos e planejar as metas da empresa para 2027. Leia mais em https://www.contabeis.com.br/noticias/81451/fim-de-ano-como-preparar-a-empresa-para-2027/",
       "publishedAt": "2026-12-23T13:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 15,
       "impactTags": [],
       "impactLabels": [],
@@ -2025,7 +2219,7 @@
       "summary": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
       "publishedAt": "2026-12-23T10:18:57+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 47,
       "impactTags": [
         "reforma",
@@ -2055,7 +2249,7 @@
       "summary": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
       "publishedAt": "2026-12-23T08:40:24+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 29,
       "impactTags": [
         "caixa",
@@ -2092,7 +2286,7 @@
       "publishedAt": "2026-12-23T08:05:26+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 16,
+      "score": 10,
       "impactTags": [
         "caixa",
         "reforma",
@@ -2104,7 +2298,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "media",
-      "opportunityScore": 51,
+      "opportunityScore": 45,
       "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
       "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
       "whyItMatters": "pode alterar fluxo de caixa e precificação",
@@ -2123,7 +2317,7 @@
       "summary": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores Sistema FENACON",
       "publishedAt": "2026-12-23T03:21:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 17,
       "impactTags": [
         "reforma",
@@ -2153,7 +2347,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS detalham regras sobre importações, obras, seguros e veículos, com reflexos nos transportes e na indústria Diário do Transporte",
       "publishedAt": "2026-12-23T00:10:16+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -2709,7 +2903,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -2738,7 +2932,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal e Polícia Federal atuam na interceptação de fuzil enviado ao Grande Recife",
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -3179,7 +3373,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal apreende 111 toneladas de mercadorias avaliadas em R$ 50 milhões no Porto do Rio de Janeiro",
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -3208,7 +3402,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
       "publishedAt": "2026-12-23T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 32,
       "impactTags": [
         "risco",
@@ -3614,7 +3808,7 @@
       "summary": "Veja como avaliar finanças, custos, tributos, mercado e riscos para definir metas e preparar a empresa para 2027. Leia mais em https://www.contabeis.com.br/noticias/81450/planejamento-2027-5-analises-essenciais-para-as-empresas/",
       "publishedAt": "2026-12-22T17:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 15,
       "impactTags": [
         "oportunidade"
@@ -3672,7 +3866,7 @@
       "summary": "Conciliações, estoques, provisões e obrigações fiscais estão entre os pontos que contadores devem revisar antes de fechar o balanço de 2026. Leia mais em https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
       "publishedAt": "2026-12-22T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [
         "oportunidade"
@@ -3700,7 +3894,7 @@
       "summary": "Mesmo com adiamento, Receita e CGIBS detalham cobrança de CBS e IBS em 5 atos BPMoney",
       "publishedAt": "2026-12-22T13:54:14+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "risco",
@@ -3732,7 +3926,7 @@
       "summary": "Reforma Tributária: atos da Receita e do CGIBS regulamentam CBS e IBS, com destaque para operações imobiliárias Confederação Nacional de Municípios (CNM)",
       "publishedAt": "2026-12-22T13:50:03+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 48,
       "impactTags": [
         "reforma",
@@ -3762,7 +3956,7 @@
       "summary": "Receita e CGIBS publicam 5 atos sobre a reforma tributária A Crítica de Campo Grande",
       "publishedAt": "2026-12-22T13:03:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -3792,7 +3986,7 @@
       "summary": "Reforma tributária tem 5 novos atos sobre a CBS e o IBS ISTOÉ DINHEIRO",
       "publishedAt": "2026-12-22T11:58:04+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 40,
       "impactTags": [
         "reforma",
@@ -3852,7 +4046,7 @@
       "summary": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária InfoMoney",
       "publishedAt": "2026-12-22T11:17:14+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -3946,7 +4140,7 @@
       "summary": "Carlos Alberto, o Olodum, governa a cidade de Itumirim, preside o CIM-BR e virou voz dos pequenos municípios na reforma tributária Ultima Hora Online",
       "publishedAt": "2026-12-22T04:30:48+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -4006,7 +4200,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal transforma mercadorias apreendidas em oportunidades e fortalece a formação contábil na Universidade Federal do Rio Grande do Norte",
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 17,
       "impactTags": [
         "oportunidade"
@@ -4039,7 +4233,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Perdão de dívidas do MEI pela PGFN será automático",
       "publishedAt": "2026-12-22T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -4280,7 +4474,7 @@
       "summary": "Reforma Tributária: Sindasp discute mudanças no comércio exterior FecomercioSP",
       "publishedAt": "2026-12-21T21:15:27+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "reforma",
@@ -4310,7 +4504,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Nota Fiscal Mineira entrega prêmio de R$ 1 milhão a ganhador de Ibirité",
       "publishedAt": "2026-12-21T18:50:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -4346,7 +4540,7 @@
       "summary": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
       "publishedAt": "2026-12-21T18:45:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 33,
       "impactTags": [
         "risco",
@@ -4378,7 +4572,7 @@
       "summary": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
       "publishedAt": "2026-12-21T18:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -4540,7 +4734,7 @@
       "summary": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais em https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
       "publishedAt": "2026-12-21T15:00:02+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 62,
       "impactTags": [
         "reforma",
@@ -4604,7 +4798,7 @@
       "summary": "Conciliações pendentes, estoques incorretos e provisões esquecidas podem distorcer o balanço. Veja cinco erros para evitar no fechamento anual. Leia mais em https://www.contabeis.com.br/noticias/80368/fechamento-contabil-5-erros-que-empresas-devem-evitar-em-2026/",
       "publishedAt": "2026-12-21T14:00:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [
         "oportunidade"
@@ -4758,7 +4952,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal participa de operação que apreende 3,5 toneladas de drogas no Piauí",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -4787,7 +4981,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal retém ônibus de “turismo” com cerca de R$ 1 milhão em mercadorias irregulares",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -4816,7 +5010,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal divulga resultado do Exame de Qualificação Técnica para Despachante Aduaneiro",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -4846,7 +5040,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Portaria da PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
       "publishedAt": "2026-12-21T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [],
       "impactLabels": [],
@@ -5115,7 +5309,7 @@
       "publishedAt": "2026-12-20T10:12:48+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 12,
+      "score": 6,
       "impactTags": [
         "risco",
         "oportunidade"
@@ -5125,7 +5319,7 @@
         "Oportunidade consultiva"
       ],
       "priority": "media",
-      "opportunityScore": 32,
+      "opportunityScore": 26,
       "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
       "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
       "whyItMatters": "reduz exposição fiscal e contencioso",
@@ -5144,7 +5338,7 @@
       "summary": "Arbitragem tributária no CTN JOTA Info",
       "publishedAt": "2026-12-20T08:30:43+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 11,
       "impactTags": [
         "risco",
@@ -5209,7 +5403,7 @@
       "publishedAt": "2026-12-19T19:04:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 39,
+      "score": 18,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -5218,8 +5412,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 57,
+      "priority": "media",
+      "opportunityScore": 36,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -5238,8 +5432,8 @@
       "summary": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS Comitê Gestor do IBS",
       "publishedAt": "2026-12-19T19:04:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-23T23:09:04.150976+00:00",
-      "score": 18,
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 39,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -5248,8 +5442,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 36,
+      "priority": "alta",
+      "opportunityScore": 57,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -5780,7 +5974,7 @@
       "summary": "Carf mantém cobranças de IRPJ e CSLL por transferência de ágio JOTA Info",
       "publishedAt": "2026-12-18T10:02:45+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 22,
       "impactTags": [
         "risco",
@@ -5810,7 +6004,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -5842,7 +6036,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal terá ajuste em sua estrutura organizacional",
       "publishedAt": "2026-12-18T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -5871,7 +6065,7 @@
       "summary": "Carf aprova oito novas súmulas sobre matéria tributária; veja os enunciados Migalhas",
       "publishedAt": "2026-12-17T21:01:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 22,
       "impactTags": [
         "risco",
@@ -5901,7 +6095,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: SEF/MG é destaque no Prêmio Inova 2026 e sobe ao pódio com os 4 projetos inscritos",
       "publishedAt": "2026-12-17T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -5934,7 +6128,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: SEF/MG automatiza autorização para facilitar pagamento do ICMS/ST",
       "publishedAt": "2026-12-17T14:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 30,
       "impactTags": [
         "oportunidade"
@@ -5969,7 +6163,7 @@
       "summary": "Receita e CGIBS flexibilizam pagamento de IBS e CBS em 2027 Migalhas",
       "publishedAt": "2026-12-17T11:35:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -5999,7 +6193,7 @@
       "summary": "Contencioso tributário brasileiro e uma leitura a partir do relatório da OCDE JOTA Info",
       "publishedAt": "2026-12-17T08:25:01+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -6029,7 +6223,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -6061,7 +6255,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal amplia lista de benefícios tributários da Dirbi",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [
         "obrigacao",
@@ -6100,7 +6294,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal apreende mais de 63 toneladas de mochilas falsificadas em portos do Rio de Janeiro",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -6129,7 +6323,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 23,
       "impactTags": [],
       "impactLabels": [],
@@ -6160,7 +6354,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal viabiliza transações tributárias de aproximadamente R$ 30 bilhões com os Grupos Americanas e Raízen",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -6189,7 +6383,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal recebe missão da OMA para fortalecimento do controle de bens sensíveis",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -6218,7 +6412,7 @@
       "summary": "Publicação monitorada em Receita Federal: Receita Federal publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -6249,7 +6443,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Vitória da Fazenda Nacional contra fraudes na \"pejotização esportiva\" envolvendo ex-jogador Diego Ribas",
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -6341,7 +6535,7 @@
       "summary": "Reforma Tributária: Publicado Ato conjunto RFB/CGIBS Nº 12, de 9 de dezembro de 2026 LegisWeb",
       "publishedAt": "2026-12-16T19:21:52+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 23,
       "impactTags": [
         "reforma",
@@ -6401,7 +6595,7 @@
       "summary": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 Governo Federal",
       "publishedAt": "2026-12-16T12:47:27+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -6461,7 +6655,7 @@
       "summary": "STJ rejeita recurso da Fazenda Nacional e reconhece efeitos extintivos da transação tributária com utilização de prejuízo fiscal e base negativa da CSLL Contadores.cnt.br",
       "publishedAt": "2026-12-16T12:09:55+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 30,
       "impactTags": [
         "risco",
@@ -6493,7 +6687,7 @@
       "summary": "CARF mantém glosa de imposto pago no exterior por ausência de controle na Parte B do LALUR e de prova substitutiva Contadores.cnt.br",
       "publishedAt": "2026-12-16T12:09:55+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 17,
       "impactTags": [
         "risco",
@@ -6523,7 +6717,7 @@
       "summary": "Derrota no Carf não encerra disputa bilionária do Itaú Capital Aberto",
       "publishedAt": "2026-12-16T10:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 12,
       "impactTags": [
         "risco",
@@ -6553,7 +6747,7 @@
       "summary": "Carf condena Itaú a pagar R$ 1,2 bilhão de impostos sonegados Metrópoles",
       "publishedAt": "2026-12-16T05:51:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 12,
       "impactTags": [
         "risco",
@@ -6583,7 +6777,7 @@
       "summary": "Publicação monitorada em Receita Federal: Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [
         "oportunidade"
@@ -6621,7 +6815,7 @@
       "summary": "Publicação monitorada em Receita Federal: Programa Conheça Nossa Aduana recebe estudantes da Faculdade Asces de Caruaru no Porto de Suape",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 13,
       "impactTags": [],
       "impactLabels": [],
@@ -6688,7 +6882,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN atualiza identidade visual do Regularize",
       "publishedAt": "2026-12-16T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 24,
       "impactTags": [],
       "impactLabels": [],
@@ -6719,7 +6913,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Governo de Minas paga R$ 105,7 milhões do Propag à União",
       "publishedAt": "2026-12-15T19:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -6753,7 +6947,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: SEF integra operação de combate a esquema de sonegação fiscal e ocultação de patrimônio no Vale do Rio Doce",
       "publishedAt": "2026-12-15T15:20:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 33,
       "impactTags": [
         "oportunidade"
@@ -6788,7 +6982,7 @@
       "publishedAt": "2026-12-15T13:16:33+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 39,
+      "score": 23,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -6797,8 +6991,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 57,
+      "priority": "media",
+      "opportunityScore": 41,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -6817,7 +7011,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Governo de Minas divulga datas de vencimentos e valores do IPVA 2027",
       "publishedAt": "2026-12-15T09:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 27,
       "impactTags": [
         "oportunidade"
@@ -6852,7 +7046,7 @@
       "summary": "Reforma Tributária: ato reúne regras de 18 documentos fiscais Portal Contábeis",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 22,
       "impactTags": [
         "reforma",
@@ -6882,7 +7076,7 @@
       "summary": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos Sistema FENACON",
       "publishedAt": "2026-12-15T04:57:58+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "reforma",
@@ -7042,7 +7236,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
       "publishedAt": "2026-12-15T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [],
       "impactLabels": [],
@@ -7094,36 +7288,6 @@
       }
     },
     {
-      "id": "53927c06e16b1a26",
-      "title": "Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUERDYWo2UDBqTzJxZUpQRWxVQTJEaEtXNjRtcjNmWGpvQkNtRGU5VFhvVEJXLVl5ME13WC1DZG9YcGdrZnpVMU5BWU1TRkFzUl9pek9DeWd4VU9NSDltQVNrYklsSklTelZoVHp4dzdieHNvVWpyNjB1d3lPU1JxaXJ5T01mVEJTY2d4YThNam9SUUxGRjZzQkM0WHdvV0JhQTBnT2tDb1JmTUJDSlE?oc=5",
-      "source": "Google News — CARF e contencioso",
-      "category": "carf",
-      "summary": "Arbitragem no contencioso tributário: desafios e lições da prática societária Monitor Mercantil",
-      "publishedAt": "2026-12-14T20:55:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 20,
-      "impactTags": [
-        "risco",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Risco fiscal",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 40,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
-      "whyItMatters": "reduz exposição fiscal e contencioso",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil'."
-      }
-    },
-    {
       "id": "5eb72a45478b7dcd",
       "title": "Prêmio de R$ 1 milhão da Nota Fiscal Mineira sai para morador de Ibirité",
       "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.14_NFM_1milhao/index.html",
@@ -7132,7 +7296,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Prêmio de R$ 1 milhão da Nota Fiscal Mineira sai para morador de Ibirité",
       "publishedAt": "2026-12-14T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -7158,6 +7322,36 @@
       "trechosParciais": false
     },
     {
+      "id": "53927c06e16b1a26",
+      "title": "Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUERDYWo2UDBqTzJxZUpQRWxVQTJEaEtXNjRtcjNmWGpvQkNtRGU5VFhvVEJXLVl5ME13WC1DZG9YcGdrZnpVMU5BWU1TRkFzUl9pek9DeWd4VU9NSDltQVNrYklsSklTelZoVHp4dzdieHNvVWpyNjB1d3lPU1JxaXJ5T01mVEJTY2d4YThNam9SUUxGRjZzQkM0WHdvV0JhQTBnT2tDb1JmTUJDSlE?oc=5",
+      "source": "Google News — CARF e contencioso",
+      "category": "carf",
+      "summary": "Arbitragem no contencioso tributário: desafios e lições da prática societária Monitor Mercantil",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "publicationDateEvidence": "feed:pubdate",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 20,
+      "impactTags": [
+        "risco",
+        "oportunidade"
+      ],
+      "impactLabels": [
+        "Risco fiscal",
+        "Oportunidade consultiva"
+      ],
+      "priority": "media",
+      "opportunityScore": 40,
+      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
+      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
+      "whyItMatters": "reduz exposição fiscal e contencioso",
+      "contentAngles": {
+        "linkedin": "Explique o impacto de 'Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil' para empresas e contabilidades, com orientação prática e CTA consultivo.",
+        "reels": "Use 'Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
+        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Arbitragem no contencioso tributário: desafios e lições da prática societária - Monitor Mercantil'."
+      }
+    },
+    {
       "id": "ebb505aa14a8ffd6",
       "title": "Prefeitos de MG cobram revisão do pacto federativo após reforma tributária - CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2tKOU1iTnZKUExZM0NpY2d3WXc4RkJoRGh2aWhjX3ZGZ0hRVkhqQnlMSXBSR1pvVHRJbzRpTEJVS3RCcEw5aHc2bUc4bzQ1OERsVWRXR040R1cyeTl3UE92YUJKaTdYekg1dGRWTTZTaVhadUVwMUJHUTJLNEcwVTFCQ2hBNHY0bzRhTm5JN0NpaWUtSWp6NS1qbkhYLUVOV3VfLThmSk50MlpiQ0c0?oc=5",
@@ -7166,7 +7360,7 @@
       "summary": "Prefeitos de MG cobram revisão do pacto federativo após reforma tributária CNN Brasil",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 20,
       "impactTags": [
         "reforma",
@@ -7226,7 +7420,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos Governo Federal",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -7256,7 +7450,7 @@
       "summary": "Reforma Tributária ameaça receitas de municípios mineradores Portal BE News",
       "publishedAt": "2026-12-11T12:33:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -7286,7 +7480,7 @@
       "summary": "Receita e CGIBS publicam ato conjunto sobre estimativa do valor de mercado de imóveis para o redutor de ajuste Confederação Nacional de Municípios (CNM)",
       "publishedAt": "2026-12-11T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 9,
       "impactTags": [
         "reforma",
@@ -7316,7 +7510,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN celebra acordo de R$ 271 milhões com Atlético Mineiro",
       "publishedAt": "2026-12-11T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -7347,7 +7541,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Fazenda confirma permanência de Anelize Almeida à frente da PGFN",
       "publishedAt": "2026-12-11T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -7436,7 +7630,7 @@
       "summary": "MP define alíquotas provisórias do Imposto Seletivo para 2027, de 0,5% sobre apostas a 66,7% sobre cigarros. Veja o que muda e a análise do IBPT ao UOL. O post Reforma tributária merece apoio, e a conta do governo merece cobrança apareceu primeiro em IBPT Instituto .",
       "publishedAt": "2026-12-10T19:41:16+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 44,
       "impactTags": [
         "risco",
@@ -7468,8 +7662,8 @@
       "summary": "Por Enzo Bernardes, de Brasília A proposta de emenda à Constituição (PEC 26 de 2026) aprovada nesta 5ª feira (10.dez.2026) […] O post Senado preserva utilização de créditos de PIS e Cofins para compensar débitos da CBS apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:47:09+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T11:38:08.193055+00:00",
-      "score": 26,
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 48,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -7478,8 +7672,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "media",
-      "opportunityScore": 44,
+      "priority": "alta",
+      "opportunityScore": 66,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -7498,7 +7692,7 @@
       "summary": "Advogada começou como estagiária no escritório em 2011 e entra na sociedade em 1º.jan.2027. O Demarest promoveu outras 3 advogadas. O post Karen Teruya é a nova sócia da área tributária do Demarest apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:08:32+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -7528,7 +7722,7 @@
       "summary": "Advogada atua em casos estratégicos no STF e no STJ, em Brasília. O escritório anunciou outros 4 novos sócios. O post Janaína Castro é promovida a sócia da área tributária do Machado Meyer apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:08:30+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "risco",
@@ -7562,7 +7756,7 @@
       "summary": "Em notas enviadas ao ministro Dias Toffoli, o Fisco rebate as 12 omissões apontadas por CNA, CNC e CNT e lista os atos que ainda serão publicados em dezembro. O post Adiar a reforma tributária por 1 ano tira R$ 65,46 bilhões da União, diz Receita ao STF apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:05:04+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "risco",
@@ -7596,7 +7790,7 @@
       "summary": "Por Gabriel Benevides, de Brasília O Senado Federal aprovou nesta 5ª feira (10.dez.2026) uma proposta de emenda à Constituição (PEC […] O post Senado aprova PEC que mantém IPI nos produtos do Imposto Seletivo no início de 2027 apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T16:01:17+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 50,
       "impactTags": [
         "reforma",
@@ -7626,7 +7820,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Operação 'Pano de Fundo' desarticula esquema de sonegação no setor têxtil em Betim",
       "publishedAt": "2026-12-10T16:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 22,
       "impactTags": [
         "oportunidade"
@@ -7660,7 +7854,7 @@
       "summary": "Por Leonardo Alexandre A Receita Federal atualizou o Perguntas e Respostas do Adicional da CSLL (Contribuição Social sobre o Lucro […] O post Receita amplia Perguntas e Respostas do Adicional da CSLL com novas explicações apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T13:57:06+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 38,
       "impactTags": [
         "reforma",
@@ -7690,7 +7884,7 @@
       "summary": "Por Enzo Bernardes, de Brasília A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) publicaram […] O post Receita Federal e Comitê Gestor do IBS postergam pagamento de CBS e IBS sobre importações por remessas internacionais apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T13:46:58+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 68,
       "impactTags": [
         "reforma",
@@ -7720,7 +7914,7 @@
       "summary": "Por Gabriel Benevides e Enzo Bernardes, de Brasília A Câmara dos Deputados aprovou na noite desta 4ª feira (9.dez.2026) o […] O post Câmara aprova IRRF de 5% sobre LCI/LCA, Cide sobre big techs e 25% de CSLL sobre bancos apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T01:26:42+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 33,
       "impactTags": [
         "reforma",
@@ -7750,7 +7944,7 @@
       "summary": "Por Gabriel Benevides, de Brasília A Câmara dos Deputados aprovou nesta 4ª feira (9.dez.2026) o texto-base do projeto de lei […] O post Câmara aprova projeto com alíquotas do Imposto Seletivo; texto vai ao Senado apareceu primeiro em Portal Reforma Tributária .",
       "publishedAt": "2026-12-10T01:25:29+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 45,
       "impactTags": [
         "reforma",
@@ -7781,7 +7975,7 @@
       "publishedAt": "2026-12-09T22:21:27+00:00",
       "publicationDateEvidence": "feed:pubdate",
       "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 40,
+      "score": 18,
       "impactTags": [
         "caixa",
         "reforma",
@@ -7792,8 +7986,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 75,
+      "priority": "media",
+      "opportunityScore": 53,
       "whoAffected": "Empresas com vendas B2B, estoque, créditos tributários ou necessidade de precificação.",
       "recommendedAction": "Simular impacto no fluxo de caixa, preços, créditos e contratos antes de 2027.",
       "whyItMatters": "pode alterar fluxo de caixa e precificação",
@@ -7812,7 +8006,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Leia a revista comemorativa dos 135 anos da SEF/MG",
       "publishedAt": "2026-12-09T18:30:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -7847,7 +8041,7 @@
       "summary": "Receita calcula perda de R$ 65,5 bilhões com adiamento da reforma tributária Canal Rural",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 20,
       "impactTags": [
         "reforma",
@@ -7877,7 +8071,7 @@
       "summary": "Confaz, CGIBS e Carf: Entenda o papel dos envolvidos na reforma tributária Migalhas",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 34,
       "impactTags": [
         "risco",
@@ -7904,13 +8098,13 @@
       "id": "536c5772f8621060",
       "title": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária - Comitê Gestor do IBS",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlpOazBNX1B3V1RBNGpKRUppQk5zWVlfeDQ3NXBqX1NBaERLVjYxLTFCRXZCNGg0MTR6LVR3emE2d08ydEhXVWE4OERvZUFNQ1hFWEIxZUh1YXJNTWQwYXRzVGhmaGNvcF9CWTh0YWNiWkw5ZmFPbVFkZ2VUT0VrYWJMY1RUVGpFLUdyaE9qZGFuX3E5RnA3TW5ZTG0zZnkteERyVg?oc=5",
-      "source": "Google News — Comitê Gestor IBS",
+      "source": "Google News — CARF e contencioso",
       "category": "reforma",
       "summary": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária Comitê Gestor do IBS",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 54,
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
+      "score": 34,
       "impactTags": [
         "reforma",
         "oportunidade"
@@ -7919,8 +8113,8 @@
         "Reforma Tributária",
         "Oportunidade consultiva"
       ],
-      "priority": "alta",
-      "opportunityScore": 72,
+      "priority": "media",
+      "opportunityScore": 52,
       "whoAffected": "Empresas no regime regular, contabilidades e áreas fiscal/financeira em adaptação ao IBS/CBS.",
       "recommendedAction": "Mapear processos, documentos fiscais, sistemas e decisões comerciais afetadas pela transição IBS/CBS.",
       "whyItMatters": "antecipa adaptação à Reforma Tributária",
@@ -7939,7 +8133,7 @@
       "summary": "STJ admite bloqueio de ativos antes de citação por edital em execução fiscal JOTA Info",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 15,
       "impactTags": [
         "risco",
@@ -7971,7 +8165,7 @@
       "summary": "Voto de qualidade em tempos de reforma tributária: do Carf ao CGIBS JOTA Info",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 29,
       "impactTags": [
         "risco",
@@ -8033,7 +8227,7 @@
       "summary": "STJ permite bloqueio de ativos antes de citação por edital Portal Contábeis",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 9,
       "impactTags": [
         "risco",
@@ -8065,7 +8259,7 @@
       "summary": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) para 2027 não deve passar de 9,53%. Essa é a conclusão de um estudo do IBPT, feito em parceria com a PriceTax Inteligência Tributária e divulgado nesta segunda-feira (7). O levantamento foi destaque na revista VEJA. Segundo o estudo, 9,53% é o patamar necessário […] O post Estudo do IBPT ap",
       "publishedAt": "2026-12-07T15:38:51+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 20,
       "impactTags": [
         "caixa",
@@ -8097,7 +8291,7 @@
       "summary": "Governo do Estado avalia a proposta de reforma tributária da União Agência Minas",
       "publishedAt": "2026-12-05T04:46:24+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 20,
       "impactTags": [
         "reforma",
@@ -8127,7 +8321,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: A “avó” da Nota Fiscal Mineira nasceu em 1969 e já usava sorteios para inibir a sonegação no varejo",
       "publishedAt": "2026-12-04T17:02:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 44,
       "impactTags": [
         "obrigacao",
@@ -8163,7 +8357,7 @@
       "summary": "Representantes de várias regiões do país recebem capacitações do Jornada CTAT sobre Reforma Tributária Confederação Nacional de Municípios (CNM)",
       "publishedAt": "2026-12-04T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 27,
       "impactTags": [
         "reforma",
@@ -8193,7 +8387,7 @@
       "summary": "CNJ estuda alternativas para cobrança de dívidas tributárias antes da judicialização Portal Contabeis",
       "publishedAt": "2026-12-04T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 15,
       "impactTags": [
         "risco",
@@ -8223,7 +8417,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
       "publishedAt": "2026-12-04T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [
         "risco",
@@ -8260,7 +8454,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Juiz-forano recebe prêmio especial de R$ 135 mil da Nota Fiscal Mineira",
       "publishedAt": "2026-12-03T13:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 40,
       "impactTags": [
         "obrigacao",
@@ -8296,7 +8490,7 @@
       "summary": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS Governo Federal",
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 33,
       "impactTags": [
         "reforma",
@@ -8326,7 +8520,7 @@
       "summary": "Resolução CGIBS nº 23/2026: o que mudou com o regulamento do IBS 2.0 Mattos Filho",
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 17,
       "impactTags": [
         "reforma",
@@ -8356,7 +8550,7 @@
       "summary": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária Sistema FENACON",
       "publishedAt": "2026-12-03T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 28,
       "impactTags": [
         "reforma",
@@ -8386,7 +8580,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Secretaria de Fazenda publica resolução que estabelece valor da UFEMG para 2027",
       "publishedAt": "2026-12-02T14:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -8449,7 +8643,7 @@
       "summary": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027 Mattos Filho",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 39,
       "impactTags": [
         "reforma",
@@ -8479,7 +8673,7 @@
       "summary": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal Governo Federal",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 50,
       "impactTags": [
         "reforma",
@@ -8509,7 +8703,7 @@
       "summary": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária — Receita Federal Governo Federal",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 26,
       "impactTags": [
         "reforma",
@@ -8539,7 +8733,7 @@
       "summary": "PGFN destaca contencioso tributário do agro em seminário sobre reforma Canal Rural",
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 25,
       "impactTags": [
         "risco",
@@ -8569,7 +8763,7 @@
       "summary": "Publicação monitorada em PGFN Notícias: Programa Comprei terá novas regras",
       "publishedAt": "2026-12-02T00:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 14,
       "impactTags": [],
       "impactLabels": [],
@@ -8598,7 +8792,7 @@
       "summary": "MP define alíquotas provisórias do Imposto Seletivo para 2027, de 0,5% sobre apostas a 66,7% sobre cigarros. Veja o que muda e a análise do IBPT ao UOL. O post Da guia única ao crédito tributário: o que muda para os pequenos negócios na Reforma apareceu primeiro em IBPT Instituto .",
       "publishedAt": "2026-12-01T18:29:44+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 31,
       "impactTags": [
         "caixa",
@@ -8630,7 +8824,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Balanço 2023-2026: Receita Estadual garante R$ 17,4 bilhões de arrecadação com combate à sonegação fiscal em Minas Gerais",
       "publishedAt": "2026-12-01T17:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 37,
       "impactTags": [
         "oportunidade"
@@ -8663,7 +8857,7 @@
       "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: Conselho de Contribuintes de Minas Gerais celebra 80 anos e reinaugura sede com a presença do governador",
       "publishedAt": "2026-12-01T17:00:00+00:00",
       "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 18,
       "impactTags": [
         "oportunidade"
@@ -8696,7 +8890,7 @@
       "summary": "Executivos consideram que IA generativa vai melhorar gestão do contencioso tributário EY",
       "publishedAt": "2026-12-01T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 20,
       "impactTags": [
         "risco",
@@ -8726,7 +8920,7 @@
       "summary": "São Paulo conquista 1º lugar no Prêmio de Eficiência Tributária agenciasp.sp.gov.br",
       "publishedAt": "2026-12-01T08:00:00+00:00",
       "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
+      "collectedAt": "2026-12-24T23:32:30.325501+00:00",
       "score": 11,
       "impactTags": [
         "risco",
@@ -8746,226 +8940,6 @@
         "reels": "Use 'São Paulo conquista 1º lugar no Prêmio de Eficiência Tributária - agenciasp.sp.gov.br' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
         "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'São Paulo conquista 1º lugar no Prêmio de Eficiência Tributária - agenciasp.sp.gov.br'."
       }
-    },
-    {
-      "id": "9adca3dcaf6572c0",
-      "title": "PGFN no IV Seminário Nacional de Tributação do Agronegócio",
-      "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-no-iv-seminario-nacional-de-tributacao-do-agronegocio",
-      "source": "PGFN Notícias",
-      "category": "receita",
-      "summary": "Publicação monitorada em PGFN Notícias: PGFN no IV Seminário Nacional de Tributação do Agronegócio",
-      "publishedAt": "2026-12-01T00:00:00+00:00",
-      "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 25,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 25,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'PGFN no IV Seminário Nacional de Tributação do Agronegócio' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'PGFN no IV Seminário Nacional de Tributação do Agronegócio' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'PGFN no IV Seminário Nacional de Tributação do Agronegócio'."
-      },
-      "trechos": [
-        "Procuradoria destacou desafios do contencioso no agronegócio com a reforma tributária",
-        "A Procuradoria-Geral da Fazenda Nacional (PGFN) participou do “IV Seminário Nacional de Tributação do Agronegócio”, encontro que reuniu especialistas, representantes do setor produtivo e do poder público para discutir questões relacionadas ao ambiente tributário do agronegócio.",
-        "Já Leonardo Alvim, procurador da Fazenda Nacional e coordenador do Comitê Tributário da Câmara de Segurança Jurídica da Advocacia-Geral da União (Sejan/AGU), enfatizou o caráter técnico da reforma tributária, estruturada a partir de premissas voltadas à ampliação da base de incidência e à tributação no destino para reduzir litígios e encerrar a guerra fiscal. “Ela parte de premissas que têm, no médio e longo prazo, um potencial imenso de dar segurança jurídica, previsibilidade e redução de contencioso tributário”, afirmou, ressaltando ainda que o setor agropecuário contará com um regime diferenciado dentro das novas regras e destacando ferramentas de consulta e orientação jurídica, como a Sejan, para apoiar a adaptação."
-      ],
-      "trechosParciais": true
-    },
-    {
-      "id": "8601cc1f8108b67d",
-      "title": "STJ permite arresto via Sisbajud antes de citação por edital - Portal Contábeis",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0RhLXdEOXVPVWxCWU5mUldTcDhJX05QdkFYSloyVTdEcER5cnJtYW5KWFhuSzhmTEltQVhWSFhUODItanlZNE5fV0VpcUJ3V0ptSWJ2X1hqMlFtQWg3N3RiT2NERjVucm5oNUtTajlJcVY4YUNBLUh5LWM0US1CUG42TU1tZDRhZ21SQTNvWGRUbVVLWGZTbW1KTnZlNEgxeGZqV0ZtT1g?oc=5",
-      "source": "Google News — STF/STJ tributário",
-      "category": "judicial",
-      "summary": "STJ permite arresto via Sisbajud antes de citação por edital Portal Contábeis",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 9,
-      "impactTags": [
-        "risco",
-        "judicial",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Risco fiscal",
-        "Decisão judicial",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 34,
-      "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
-      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
-      "whyItMatters": "reduz exposição fiscal e contencioso",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'STJ permite arresto via Sisbajud antes de citação por edital - Portal Contábeis' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'STJ permite arresto via Sisbajud antes de citação por edital - Portal Contábeis' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'STJ permite arresto via Sisbajud antes de citação por edital - Portal Contábeis'."
-      }
-    },
-    {
-      "id": "acf8a34bf280bd6b",
-      "title": "PGFN apresenta iniciativas para promover equidade de gênero e raça",
-      "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-apresenta-iniciativas-para-promover-equidade-de-genero-e-raca",
-      "source": "PGFN Notícias",
-      "category": "receita",
-      "summary": "Publicação monitorada em PGFN Notícias: PGFN apresenta iniciativas para promover equidade de gênero e raça",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 14,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 14,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'PGFN apresenta iniciativas para promover equidade de gênero e raça' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'PGFN apresenta iniciativas para promover equidade de gênero e raça' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'PGFN apresenta iniciativas para promover equidade de gênero e raça'."
-      },
-      "trechos": [
-        "Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero",
-        "A procuradora-geral destacou a iniciativa mais recente nesse sentido: a Portaria PGFN/MF nº 3.386, de 17 de novembro de 2026, que estabelece percentuais mínimos obrigatórios e preferenciais para a ocupação de cargos e funções de gestão por pessoas negras (pretas e pardas) e mulheres na estrutura da Procuradoria-Geral da Fazenda Nacional (PGFN). “Nossa portaria também traz regras para composição de mesa, traz regras para editorial da nossa revista, da PGFN, traz regras para participação de cursos”, frisou Anelize."
-      ],
-      "trechosParciais": true
-    },
-    {
-      "id": "2fd018dc8d98f464",
-      "title": "Retomado atendimento na unidade da PGFN em Alagoas",
-      "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/retomado-atendimento-na-unidade-da-pgfn-em-alagoas",
-      "source": "PGFN Notícias",
-      "category": "receita",
-      "summary": "Publicação monitorada em PGFN Notícias: Retomado atendimento na unidade da PGFN em Alagoas",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 14,
-      "impactTags": [],
-      "impactLabels": [],
-      "priority": "baixa",
-      "opportunityScore": 14,
-      "whoAffected": "Empresas e contabilidades que acompanham rotina fiscal.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'Retomado atendimento na unidade da PGFN em Alagoas' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'Retomado atendimento na unidade da PGFN em Alagoas' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'Retomado atendimento na unidade da PGFN em Alagoas'."
-      },
-      "trechos": [
-        "O atendimento presencial na unidade da Procuradoria-Geral da Fazenda Nacional em Alagoas foi retomado após um incêndio ocorrido em 22 de novembro. O Corpo de Bombeiros realizou uma perícia para atestar a segurança do local e os serviços já foram retomados de forma presencial.",
-        "O atendimento presencial ao público em Alagoas é realizado de segunda a sexta, das 8h30 às 11h30 e das 13h30 às 16h30, na Praça D.Pedro II, nº 16 - Centro (Maceió/AL), no portal Regularize ou pelo e-mail atendimento.prfn5regiao@pgfn.gov.br."
-      ],
-      "trechosParciais": false
-    },
-    {
-      "id": "ae2f75d086dbe431",
-      "title": "A tese do STJ sobre o patrimônio do sócio não vale para a dívida tributária - JOTA Info",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnlxN3VvTFQ4M3pQZkxESmU0SW5PT0QzUEtWSDVLcERDMVlUMlBxdVNxVlA5T3ZENnZXOWFTYm5QSl9EOWQyRmdOcHVCNlg1VVVxci1ER0NjcW13TzVFX190VDlGSElCRzU2UXJ5RnVPQjU3UERIclp4Z3gzM1ZzWTczQVh1Rk5jR0tYWkRGSTJjOTA1NFNkc0gwUjAtdXhTblhyUGZwbXBMdDI3cFhYRzhObHRTTzJTcVUxdlJjQWc?oc=5",
-      "source": "Google News — STF/STJ tributário",
-      "category": "judicial",
-      "summary": "A tese do STJ sobre o patrimônio do sócio não vale para a dívida tributária JOTA Info",
-      "publishedAt": "2026-11-27T05:45:54+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-22T23:09:01.650236+00:00",
-      "score": 5,
-      "impactTags": [
-        "risco",
-        "judicial",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Risco fiscal",
-        "Decisão judicial",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 30,
-      "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
-      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
-      "whyItMatters": "reduz exposição fiscal e contencioso",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'A tese do STJ sobre o patrimônio do sócio não vale para a dívida tributária - JOTA Info' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'A tese do STJ sobre o patrimônio do sócio não vale para a dívida tributária - JOTA Info' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'A tese do STJ sobre o patrimônio do sócio não vale para a dívida tributária - JOTA Info'."
-      }
-    },
-    {
-      "id": "ca174078e11f6c06",
-      "title": "STJ admite bloqueio via Sisbajud antes da citação por edital em execução fiscal - Migalhas",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0lXSWNkNVZTNm83LVFDMGRuRDNCSEQ4VnVRTmJvTnRjRHhTZE5yTW5BVDBUX0hLMEp4Si1sSEM5U1FGVWFXSEVRTHNRRnI3TEF0b2c1ZTlKTV9ad2psbFVQbF91X3o0TzRfNktqaFRDLWlvU25MSGI2T0g2Skd6V2Y0WlAydktycC1sRmZoZk5NWFZxSmwzcVBjWmRsNzJLcEFfRUNVMzF1UlRRb3lV?oc=5",
-      "source": "Google News — STF/STJ tributário",
-      "category": "judicial",
-      "summary": "STJ admite bloqueio via Sisbajud antes da citação por edital em execução fiscal Migalhas",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "publicationDateEvidence": "feed:pubdate",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 15,
-      "impactTags": [
-        "risco",
-        "judicial",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Risco fiscal",
-        "Decisão judicial",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 40,
-      "whoAffected": "Empresas com teses tributárias, créditos, autuações ou operações similares.",
-      "recommendedAction": "Revisar exposição fiscal, documentação de suporte e oportunidade de tese/regularização.",
-      "whyItMatters": "reduz exposição fiscal e contencioso",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'STJ admite bloqueio via Sisbajud antes da citação por edital em execução fiscal - Migalhas' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'STJ admite bloqueio via Sisbajud antes da citação por edital em execução fiscal - Migalhas' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'STJ admite bloqueio via Sisbajud antes da citação por edital em execução fiscal - Migalhas'."
-      }
-    },
-    {
-      "id": "92d8384f2a256497",
-      "title": "R$ 1 milhão: Maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro",
-      "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.11.25_NFM_1milhao/index.html",
-      "source": "SEF Minas Gerais — Empresas",
-      "category": "icms",
-      "summary": "Publicação monitorada em SEF Minas Gerais — Empresas: R$ 1 milhão: Maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro",
-      "publishedAt": "2026-11-25T13:00:00+00:00",
-      "publicationDateEvidence": "html:configured-regex",
-      "collectedAt": "2026-12-24T18:52:02.857496+00:00",
-      "score": 40,
-      "impactTags": [
-        "obrigacao",
-        "oportunidade"
-      ],
-      "impactLabels": [
-        "Obrigação acessória",
-        "Oportunidade consultiva"
-      ],
-      "priority": "media",
-      "opportunityScore": 50,
-      "whoAffected": "Contabilidades, financeiro e empresas com obrigações acessórias no período.",
-      "recommendedAction": "Ler a fonte original, salvar evidências e avaliar se há impacto em clientes ativos.",
-      "whyItMatters": "gera pauta consultiva para orientar clientes",
-      "contentAngles": {
-        "linkedin": "Explique o impacto de 'R$ 1 milhão: Maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro' para empresas e contabilidades, com orientação prática e CTA consultivo.",
-        "reels": "Use 'R$ 1 milhão: Maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro' como gancho, explique o risco em 20 segundos e finalize com uma ação recomendada.",
-        "whatsapp": "Alerta curto para clientes: resumo, impacto e próximo passo sobre 'R$ 1 milhão: Maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro'."
-      },
-      "trechos": [
-        "Concorrerão as notas fiscais emitidas com a inclusão do CPF entre 1 de janeiro e 6 de dezembro de 2026",
-        "Já imaginou começar o novo ano com R$ 1 milhão na conta? A Nota Fiscal Mineira vai sortear a maior premiação do programa e você pode ser o próximo milionário! O sorteio será realizado na sede da Secretaria de Estado de Fazenda de Minas Gerais (SEF/MG), em Belo Horizonte, em 14 de dezembro.",
-        "Uma vez cadastrado, o consumidor só precisará solicitar a nota fiscal com a inclusão do CPF em todas as compras."
-      ],
-      "trechosParciais": true
     }
   ],
   "sourcesOk": 15,
@@ -9100,7 +9074,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 20,
+      "items": 19,
       "detailFailureCount": 0,
       "detailFailures": []
     },
@@ -9150,7 +9124,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 27,
+      "items": 26,
       "detailFailureCount": 0,
       "detailFailures": []
     },
@@ -9279,7 +9253,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 20,
+      "items": 19,
       "detailFailureCount": 0,
       "detailFailures": []
     },
@@ -9329,7 +9303,7 @@
       "critical": false,
       "ok": true,
       "parserRecognized": true,
-      "items": 27,
+      "items": 26,
       "detailFailureCount": 0,
       "detailFailures": []
     },
